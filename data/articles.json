@@ -10342,6 +10342,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-lf49dfmfhwqj33zaj-patrick-collison-you-are-wrong-about-street-furniture",
+    "title": "Patrick Collison you are WRONG about street furniture!!! — LessWrong",
+    "excerpt": "I would like our public spaces to be more beautiful and comfortable. So would some other guys on the internet, but to me they seem pretty confused ab…",
+    "author": "BenPace",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+    "publishedAt": "2026-11-28T17:49:13Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 187,
+    "comments": 201,
+    "engagementScore": 589,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/vwpuysszkadaoz2czyok",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/vwpuysszkadaoz2czyok",
+    "platforms": {
+      "hn": {
+        "points": 187,
+        "comments": 201,
+        "itemUrl": "https://news.ycombinator.com/item?id=50680129"
+      }
+    }
+  },
+  {
     "id": "newyorker-com-tech-annals-of-technology-the-space-doctors-big-idea-einstein-general-relativity",
     "title": "The Space Doctor’s Big Idea",
     "excerpt": "Einstein’s theory of general relativity, explained using only the thousand most common words in English.",
@@ -11080,30 +11104,6 @@
         "points": 202,
         "comments": 175,
         "itemUrl": "https://news.ycombinator.com/item?id=12159792"
-      }
-    }
-  },
-  {
-    "id": "lesswrong-com-posts-lf49dfmfhwqj33zaj-patrick-collison-you-are-wrong-about-street-furniture",
-    "title": "Patrick Collison you are WRONG about street furniture!!! — LessWrong",
-    "excerpt": "I would like our public spaces to be more beautiful and comfortable. So would some other guys on the internet, but to me they seem pretty confused ab…",
-    "author": "BenPace",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
-    "publishedAt": "2026-11-28T17:49:13Z",
-    "category": "Learning",
-    "readingMinutes": 5,
-    "likes": 177,
-    "comments": 187,
-    "engagementScore": 551,
-    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/vwpuysszkadaoz2czyok",
-    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/vwpuysszkadaoz2czyok",
-    "platforms": {
-      "hn": {
-        "points": 177,
-        "comments": 187,
-        "itemUrl": "https://news.ycombinator.com/item?id=50680129"
       }
     }
   },
