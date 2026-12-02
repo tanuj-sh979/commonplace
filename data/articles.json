@@ -10228,6 +10228,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-lf49dfmfhwqj33zaj-patrick-collison-you-are-wrong-about-street-furniture",
+    "title": "Patrick Collison you are WRONG about street furniture!!! — LessWrong",
+    "excerpt": "I would like our public spaces to be more beautiful and comfortable. So would some other guys on the internet, but to me they seem pretty confused ab…",
+    "author": "BenPace",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+    "publishedAt": "2026-11-28T17:49:13Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 189,
+    "comments": 202,
+    "engagementScore": 593,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/vwpuysszkadaoz2czyok",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/vwpuysszkadaoz2czyok",
+    "platforms": {
+      "hn": {
+        "points": 189,
+        "comments": 202,
+        "itemUrl": "https://news.ycombinator.com/item?id=50680129"
+      }
+    }
+  },
+  {
     "id": "honest-broker-com-p-30-of-children-ages-5-7-are-on-tiktok",
     "title": "30% of Children Ages 5-7 Are on TikTok",
     "excerpt": "",
@@ -10338,30 +10362,6 @@
         "points": 260,
         "comments": 165,
         "itemUrl": "https://news.ycombinator.com/item?id=23913340"
-      }
-    }
-  },
-  {
-    "id": "lesswrong-com-posts-lf49dfmfhwqj33zaj-patrick-collison-you-are-wrong-about-street-furniture",
-    "title": "Patrick Collison you are WRONG about street furniture!!! — LessWrong",
-    "excerpt": "I would like our public spaces to be more beautiful and comfortable. So would some other guys on the internet, but to me they seem pretty confused ab…",
-    "author": "BenPace",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
-    "publishedAt": "2026-11-28T17:49:13Z",
-    "category": "Learning",
-    "readingMinutes": 5,
-    "likes": 187,
-    "comments": 201,
-    "engagementScore": 589,
-    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/vwpuysszkadaoz2czyok",
-    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/vwpuysszkadaoz2czyok",
-    "platforms": {
-      "hn": {
-        "points": 187,
-        "comments": 201,
-        "itemUrl": "https://news.ycombinator.com/item?id=50680129"
       }
     }
   },
