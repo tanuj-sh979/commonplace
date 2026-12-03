@@ -1572,6 +1572,30 @@
     }
   },
   {
+    "id": "honest-broker-com-p-dont-trust-people-who-talk-like-this",
+    "title": "Don't Trust People Who Talk Like This",
+    "excerpt": "The beginning of wisdom is calling things by their right names.",
+    "author": "Ted Gioia",
+    "sourceSlug": "honest-broker-com",
+    "sourceName": "The Honest Broker",
+    "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+    "publishedAt": "2026-12-02T12:37:23Z",
+    "category": "Creativity",
+    "readingMinutes": 5,
+    "likes": 988,
+    "comments": 422,
+    "engagementScore": 1832,
+    "coverImage": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
+    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
+    "platforms": {
+      "hn": {
+        "points": 988,
+        "comments": 422,
+        "itemUrl": "https://news.ycombinator.com/item?id=50728302"
+      }
+    }
+  },
+  {
     "id": "paulgraham-com-ff-html",
     "title": "Female Founders",
     "excerpt": "",
@@ -2288,30 +2312,6 @@
         "points": 534,
         "comments": 488,
         "itemUrl": "https://news.ycombinator.com/item?id=30992322"
-      }
-    }
-  },
-  {
-    "id": "experimental-history-com-p-face-it-youre-a-crazy-person",
-    "title": "Face it: you're a crazy person",
-    "excerpt": "OR: why your brain needs a boxcutter",
-    "author": "surprisetalk",
-    "sourceSlug": "experimental-history-com",
-    "sourceName": "Experimental History",
-    "url": "https://www.experimental-history.com/p/face-it-youre-a-crazy-person",
-    "publishedAt": "2025-07-28T13:23:35Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 760,
-    "comments": 371,
-    "engagementScore": 1502,
-    "coverImage": "https://substackcdn.com/image/fetch/$s_!tT8r!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95c055d3-ab96-41fb-a077-91a2a9e460ad_1196x1654.jpeg",
-    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!tT8r!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95c055d3-ab96-41fb-a077-91a2a9e460ad_1196x1654.jpeg",
-    "platforms": {
-      "hn": {
-        "points": 760,
-        "comments": 371,
-        "itemUrl": "https://news.ycombinator.com/item?id=44710651"
       }
     }
   }
