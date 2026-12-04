@@ -1336,6 +1336,30 @@
     }
   },
   {
+    "id": "honest-broker-com-p-dont-trust-people-who-talk-like-this",
+    "title": "Don't Trust People Who Talk Like This",
+    "excerpt": "The beginning of wisdom is calling things by their right names.",
+    "author": "Ted Gioia",
+    "sourceSlug": "honest-broker-com",
+    "sourceName": "The Honest Broker",
+    "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+    "publishedAt": "2026-12-02T12:37:23Z",
+    "category": "Creativity",
+    "readingMinutes": 5,
+    "likes": 1072,
+    "comments": 456,
+    "engagementScore": 1984,
+    "coverImage": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
+    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
+    "platforms": {
+      "hn": {
+        "points": 1072,
+        "comments": 456,
+        "itemUrl": "https://news.ycombinator.com/item?id=50728302"
+      }
+    }
+  },
+  {
     "id": "sive-rs-itunes",
     "title": "The day Steve Jobs dissed me in a keynote | Derek Sivers",
     "excerpt": "Derek Sivers official site. Thoughts on philosophy, culture, self-improvement. Author of Useful Not True, How to Live, Hell Yeah or No, Anything You Want.",
@@ -1568,30 +1592,6 @@
         "points": 401,
         "comments": 717,
         "itemUrl": "https://news.ycombinator.com/item?id=16569778"
-      }
-    }
-  },
-  {
-    "id": "honest-broker-com-p-dont-trust-people-who-talk-like-this",
-    "title": "Don't Trust People Who Talk Like This",
-    "excerpt": "The beginning of wisdom is calling things by their right names.",
-    "author": "Ted Gioia",
-    "sourceSlug": "honest-broker-com",
-    "sourceName": "The Honest Broker",
-    "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-    "publishedAt": "2026-12-02T12:37:23Z",
-    "category": "Creativity",
-    "readingMinutes": 5,
-    "likes": 988,
-    "comments": 422,
-    "engagementScore": 1832,
-    "coverImage": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
-    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
-    "platforms": {
-      "hn": {
-        "points": 988,
-        "comments": 422,
-        "itemUrl": "https://news.ycombinator.com/item?id=50728302"
       }
     }
   },
@@ -7550,6 +7550,30 @@
         "points": 489,
         "comments": 134,
         "itemUrl": "https://news.ycombinator.com/item?id=23996407"
+      }
+    }
+  },
+  {
+    "id": "noemamag-com-intellectual-debt-after-generative-ai",
+    "title": "Intellectual Debt After Generative AI | NOEMA",
+    "excerpt": "Who bears the cost when people and institutions stop cultivating real expertise?",
+    "author": "theanonymousone",
+    "sourceSlug": "noemamag-com",
+    "sourceName": "NOEMA",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+    "publishedAt": "2026-12-04T07:24:44Z",
+    "category": "Original Thinking",
+    "readingMinutes": 5,
+    "likes": 287,
+    "comments": 235,
+    "engagementScore": 757,
+    "coverImage": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+    "thumbnailUrl": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+    "platforms": {
+      "hn": {
+        "points": 287,
+        "comments": 235,
+        "itemUrl": "https://news.ycombinator.com/item?id=50757517"
       }
     }
   },
@@ -17527,14 +17551,14 @@
     "category": "Creativity",
     "readingMinutes": 5,
     "likes": 135,
-    "comments": 77,
-    "engagementScore": 289,
+    "comments": 76,
+    "engagementScore": 287,
     "coverImage": "https://i0.wp.com/longreads.com/wp-content/uploads/2026/10/Red-Tinted-Image-Edit.png?fit=2400%2C1400&ssl=1",
     "thumbnailUrl": "https://i0.wp.com/longreads.com/wp-content/uploads/2026/10/Red-Tinted-Image-Edit.png?fit=2400%2C1400&ssl=1",
     "platforms": {
       "hn": {
         "points": 135,
-        "comments": 77,
+        "comments": 76,
         "itemUrl": "https://news.ycombinator.com/item?id=50369754"
       }
     }
@@ -26422,30 +26446,6 @@
         "points": 41,
         "comments": 13,
         "itemUrl": "https://news.ycombinator.com/item?id=44916325"
-      }
-    }
-  },
-  {
-    "id": "noemamag-com-tomorrows-democracy-is-open-source",
-    "title": "Tomorrow’s Democracy Is Open Source | NOEMA",
-    "excerpt": "Technology can realize greatly intensified forms of continuous democratic participation, but such applications must be openly developed and publicly owned.",
-    "author": "jprohov",
-    "sourceSlug": "noemamag-com",
-    "sourceName": "NOEMA",
-    "url": "https://www.noemamag.com/tomorrows-democracy-is-open-source",
-    "publishedAt": "2023-09-12T20:44:07Z",
-    "category": "Original Thinking",
-    "readingMinutes": 5,
-    "likes": 46,
-    "comments": 10,
-    "engagementScore": 66,
-    "coverImage": "https://noemamag.imgix.net/2023/09/Democratic_Participation_Final.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=78e556b11b79b0364ac3534b650f543d",
-    "thumbnailUrl": "https://noemamag.imgix.net/2023/09/Democratic_Participation_Final.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=78e556b11b79b0364ac3534b650f543d",
-    "platforms": {
-      "hn": {
-        "points": 46,
-        "comments": 10,
-        "itemUrl": "https://news.ycombinator.com/item?id=37487984"
       }
     }
   },
