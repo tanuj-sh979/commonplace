@@ -1312,6 +1312,30 @@
     }
   },
   {
+    "id": "honest-broker-com-p-dont-trust-people-who-talk-like-this",
+    "title": "Don't Trust People Who Talk Like This",
+    "excerpt": "The beginning of wisdom is calling things by their right names.",
+    "author": "Ted Gioia",
+    "sourceSlug": "honest-broker-com",
+    "sourceName": "The Honest Broker",
+    "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+    "publishedAt": "2026-12-02T12:37:23Z",
+    "category": "Creativity",
+    "readingMinutes": 5,
+    "likes": 1083,
+    "comments": 457,
+    "engagementScore": 1997,
+    "coverImage": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
+    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
+    "platforms": {
+      "hn": {
+        "points": 1083,
+        "comments": 457,
+        "itemUrl": "https://news.ycombinator.com/item?id=50728302"
+      }
+    }
+  },
+  {
     "id": "theatlantic-com-ideas-archive-2022-08-marc-andreessens-opposition-housing-project-nimby-671061",
     "title": "Marc Andreessen says he’s for new housing, but records tell a different story",
     "excerpt": "Marc Andreessen says he’s all for more new housing, but public records tell a different story.",
@@ -1332,30 +1356,6 @@
         "points": 503,
         "comments": 744,
         "itemUrl": "https://news.ycombinator.com/item?id=32350657"
-      }
-    }
-  },
-  {
-    "id": "honest-broker-com-p-dont-trust-people-who-talk-like-this",
-    "title": "Don't Trust People Who Talk Like This",
-    "excerpt": "The beginning of wisdom is calling things by their right names.",
-    "author": "Ted Gioia",
-    "sourceSlug": "honest-broker-com",
-    "sourceName": "The Honest Broker",
-    "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-    "publishedAt": "2026-12-02T12:37:23Z",
-    "category": "Creativity",
-    "readingMinutes": 5,
-    "likes": 1072,
-    "comments": 456,
-    "engagementScore": 1984,
-    "coverImage": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
-    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
-    "platforms": {
-      "hn": {
-        "points": 1072,
-        "comments": 456,
-        "itemUrl": "https://news.ycombinator.com/item?id=50728302"
       }
     }
   },
@@ -2362,6 +2362,30 @@
     }
   },
   {
+    "id": "noemamag-com-intellectual-debt-after-generative-ai",
+    "title": "Intellectual Debt After Generative AI | NOEMA",
+    "excerpt": "Who bears the cost when people and institutions stop cultivating real expertise?",
+    "author": "theanonymousone",
+    "sourceSlug": "noemamag-com",
+    "sourceName": "NOEMA",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+    "publishedAt": "2026-12-04T07:24:44Z",
+    "category": "Original Thinking",
+    "readingMinutes": 5,
+    "likes": 633,
+    "comments": 428,
+    "engagementScore": 1489,
+    "coverImage": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+    "thumbnailUrl": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+    "platforms": {
+      "hn": {
+        "points": 633,
+        "comments": 428,
+        "itemUrl": "https://news.ycombinator.com/item?id=50757517"
+      }
+    }
+  },
+  {
     "id": "theatlantic-com-ideas-2026-01-america-fascism-trump-maga-ice-685751",
     "title": "Yes, It's Fascism",
     "excerpt": "Until recently, I thought it a term best avoided. But now, the resemblances are too many and too strong to deny.",
@@ -2791,14 +2815,14 @@
     "category": "Original Thinking",
     "readingMinutes": 5,
     "likes": 181,
-    "comments": 569,
-    "engagementScore": 1319,
+    "comments": 571,
+    "engagementScore": 1323,
     "coverImage": "https://noemamag.imgix.net/2026/01/The-Mythology-of-Conscious-AI-scaled.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=ac64b80d34a8583e44429565e7df4a07",
     "thumbnailUrl": "https://noemamag.imgix.net/2026/01/The-Mythology-of-Conscious-AI-scaled.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=ac64b80d34a8583e44429565e7df4a07",
     "platforms": {
       "hn": {
         "points": 181,
-        "comments": 569,
+        "comments": 571,
         "itemUrl": "https://news.ycombinator.com/item?id=50595537"
       }
     }
@@ -7554,30 +7578,6 @@
     }
   },
   {
-    "id": "noemamag-com-intellectual-debt-after-generative-ai",
-    "title": "Intellectual Debt After Generative AI | NOEMA",
-    "excerpt": "Who bears the cost when people and institutions stop cultivating real expertise?",
-    "author": "theanonymousone",
-    "sourceSlug": "noemamag-com",
-    "sourceName": "NOEMA",
-    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
-    "publishedAt": "2026-12-04T07:24:44Z",
-    "category": "Original Thinking",
-    "readingMinutes": 5,
-    "likes": 287,
-    "comments": 235,
-    "engagementScore": 757,
-    "coverImage": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
-    "thumbnailUrl": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
-    "platforms": {
-      "hn": {
-        "points": 287,
-        "comments": 235,
-        "itemUrl": "https://news.ycombinator.com/item?id=50757517"
-      }
-    }
-  },
-  {
     "id": "theatlantic-com-politics-archive-2017-08-the-most-common-error-in-coverage-of-the-google-memo-536181",
     "title": "The Most Common Error in Media Coverage of the Google Memo",
     "excerpt": "Many headlines labeled the document “anti-diversity,” misleading readers about its actual contents.",
@@ -10118,6 +10118,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-lf49dfmfhwqj33zaj-patrick-collison-you-are-wrong-about-street-furniture",
+    "title": "Patrick Collison you are WRONG about street furniture!!! — LessWrong",
+    "excerpt": "I would like our public spaces to be more beautiful and comfortable. So would some other guys on the internet, but to me they seem pretty confused ab…",
+    "author": "BenPace",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+    "publishedAt": "2026-11-28T17:49:13Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 189,
+    "comments": 207,
+    "engagementScore": 603,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/vwpuysszkadaoz2czyok",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/vwpuysszkadaoz2czyok",
+    "platforms": {
+      "hn": {
+        "points": 189,
+        "comments": 207,
+        "itemUrl": "https://news.ycombinator.com/item?id=50680129"
+      }
+    }
+  },
+  {
     "id": "gwern-net-banner",
     "title": "A/B test of banner ads vs. traffic",
     "excerpt": "9 months of daily A/B-testing of Google AdSense banner ads on Gwern.net indicates banner ads decrease total traffic substantially, possibly due to spillover effects in reader engagement and resharing.",
@@ -10228,30 +10252,6 @@
         "points": 282,
         "comments": 157,
         "itemUrl": "https://news.ycombinator.com/item?id=38733440"
-      }
-    }
-  },
-  {
-    "id": "lesswrong-com-posts-lf49dfmfhwqj33zaj-patrick-collison-you-are-wrong-about-street-furniture",
-    "title": "Patrick Collison you are WRONG about street furniture!!! — LessWrong",
-    "excerpt": "I would like our public spaces to be more beautiful and comfortable. So would some other guys on the internet, but to me they seem pretty confused ab…",
-    "author": "BenPace",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
-    "publishedAt": "2026-11-28T17:49:13Z",
-    "category": "Learning",
-    "readingMinutes": 5,
-    "likes": 189,
-    "comments": 203,
-    "engagementScore": 595,
-    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/vwpuysszkadaoz2czyok",
-    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/vwpuysszkadaoz2czyok",
-    "platforms": {
-      "hn": {
-        "points": 189,
-        "comments": 203,
-        "itemUrl": "https://news.ycombinator.com/item?id=50680129"
       }
     }
   },
