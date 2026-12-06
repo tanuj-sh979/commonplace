@@ -1322,15 +1322,15 @@
     "publishedAt": "2026-12-02T12:37:23Z",
     "category": "Creativity",
     "readingMinutes": 5,
-    "likes": 1083,
-    "comments": 457,
-    "engagementScore": 1997,
+    "likes": 1087,
+    "comments": 459,
+    "engagementScore": 2005,
     "coverImage": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
     "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
     "platforms": {
       "hn": {
-        "points": 1083,
-        "comments": 457,
+        "points": 1087,
+        "comments": 459,
         "itemUrl": "https://news.ycombinator.com/item?id=50728302"
       }
     }
@@ -1844,6 +1844,30 @@
         "points": 1275,
         "comments": 207,
         "itemUrl": "https://news.ycombinator.com/item?id=6041765"
+      }
+    }
+  },
+  {
+    "id": "noemamag-com-intellectual-debt-after-generative-ai",
+    "title": "Intellectual Debt After Generative AI | NOEMA",
+    "excerpt": "Who bears the cost when people and institutions stop cultivating real expertise?",
+    "author": "theanonymousone",
+    "sourceSlug": "noemamag-com",
+    "sourceName": "NOEMA",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+    "publishedAt": "2026-12-04T07:24:44Z",
+    "category": "Original Thinking",
+    "readingMinutes": 5,
+    "likes": 709,
+    "comments": 480,
+    "engagementScore": 1669,
+    "coverImage": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+    "thumbnailUrl": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+    "platforms": {
+      "hn": {
+        "points": 709,
+        "comments": 480,
+        "itemUrl": "https://news.ycombinator.com/item?id=50757517"
       }
     }
   },
@@ -2362,30 +2386,6 @@
     }
   },
   {
-    "id": "noemamag-com-intellectual-debt-after-generative-ai",
-    "title": "Intellectual Debt After Generative AI | NOEMA",
-    "excerpt": "Who bears the cost when people and institutions stop cultivating real expertise?",
-    "author": "theanonymousone",
-    "sourceSlug": "noemamag-com",
-    "sourceName": "NOEMA",
-    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
-    "publishedAt": "2026-12-04T07:24:44Z",
-    "category": "Original Thinking",
-    "readingMinutes": 5,
-    "likes": 633,
-    "comments": 428,
-    "engagementScore": 1489,
-    "coverImage": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
-    "thumbnailUrl": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
-    "platforms": {
-      "hn": {
-        "points": 633,
-        "comments": 428,
-        "itemUrl": "https://news.ycombinator.com/item?id=50757517"
-      }
-    }
-  },
-  {
     "id": "theatlantic-com-ideas-2026-01-america-fascism-trump-maga-ice-685751",
     "title": "Yes, It's Fascism",
     "excerpt": "Until recently, I thought it a term best avoided. But now, the resemblances are too many and too strong to deny.",
@@ -2815,14 +2815,14 @@
     "category": "Original Thinking",
     "readingMinutes": 5,
     "likes": 181,
-    "comments": 571,
-    "engagementScore": 1323,
+    "comments": 572,
+    "engagementScore": 1325,
     "coverImage": "https://noemamag.imgix.net/2026/01/The-Mythology-of-Conscious-AI-scaled.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=ac64b80d34a8583e44429565e7df4a07",
     "thumbnailUrl": "https://noemamag.imgix.net/2026/01/The-Mythology-of-Conscious-AI-scaled.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=ac64b80d34a8583e44429565e7df4a07",
     "platforms": {
       "hn": {
         "points": 181,
-        "comments": 571,
+        "comments": 572,
         "itemUrl": "https://news.ycombinator.com/item?id=50595537"
       }
     }
@@ -5648,6 +5648,30 @@
         "points": 661,
         "comments": 120,
         "itemUrl": "https://news.ycombinator.com/item?id=28785117"
+      }
+    }
+  },
+  {
+    "id": "lesswrong-com-posts-drj97tmuiwf3e9xya-anthropic-is-not-living-up-to-its-ideals",
+    "title": "Anthropic is not living up to its ideals — LessWrong",
+    "excerpt": "I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…",
+    "author": "eatitraw",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "publishedAt": "2026-12-05T20:43:01Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 380,
+    "comments": 260,
+    "engagementScore": 900,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+    "platforms": {
+      "hn": {
+        "points": 380,
+        "comments": 260,
+        "itemUrl": "https://news.ycombinator.com/item?id=50777628"
       }
     }
   },
@@ -21676,28 +21700,6 @@
         "points": 139,
         "comments": 24,
         "itemUrl": "https://news.ycombinator.com/item?id=5211625"
-      }
-    }
-  },
-  {
-    "id": "lesswrong-com-lw-2b0-bayes-theorem-illustrated-my-way",
-    "title": "Bayes' Theorem Illustrated",
-    "excerpt": "",
-    "author": "astrofinch",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://lesswrong.com/lw/2b0/bayes_theorem_illustrated_my_way",
-    "publishedAt": "2012-03-04T06:39:05Z",
-    "category": "Learning",
-    "readingMinutes": 4,
-    "likes": 160,
-    "comments": 13,
-    "engagementScore": 186,
-    "platforms": {
-      "hn": {
-        "points": 160,
-        "comments": 13,
-        "itemUrl": "https://news.ycombinator.com/item?id=3662162"
       }
     }
   },

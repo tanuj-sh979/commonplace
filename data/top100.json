@@ -1322,15 +1322,15 @@
     "publishedAt": "2026-12-02T12:37:23Z",
     "category": "Creativity",
     "readingMinutes": 5,
-    "likes": 1083,
-    "comments": 457,
-    "engagementScore": 1997,
+    "likes": 1087,
+    "comments": 459,
+    "engagementScore": 2005,
     "coverImage": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
     "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
     "platforms": {
       "hn": {
-        "points": 1083,
-        "comments": 457,
+        "points": 1087,
+        "comments": 459,
         "itemUrl": "https://news.ycombinator.com/item?id=50728302"
       }
     }
@@ -1848,6 +1848,30 @@
     }
   },
   {
+    "id": "noemamag-com-intellectual-debt-after-generative-ai",
+    "title": "Intellectual Debt After Generative AI | NOEMA",
+    "excerpt": "Who bears the cost when people and institutions stop cultivating real expertise?",
+    "author": "theanonymousone",
+    "sourceSlug": "noemamag-com",
+    "sourceName": "NOEMA",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+    "publishedAt": "2026-12-04T07:24:44Z",
+    "category": "Original Thinking",
+    "readingMinutes": 5,
+    "likes": 709,
+    "comments": 480,
+    "engagementScore": 1669,
+    "coverImage": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+    "thumbnailUrl": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+    "platforms": {
+      "hn": {
+        "points": 709,
+        "comments": 480,
+        "itemUrl": "https://news.ycombinator.com/item?id=50757517"
+      }
+    }
+  },
+  {
     "id": "patrickcollison-com-pollution",
     "title": "The cognitive costs of air pollution",
     "excerpt": "",
@@ -2288,30 +2312,6 @@
         "points": 515,
         "comments": 498,
         "itemUrl": "https://news.ycombinator.com/item?id=46670524"
-      }
-    }
-  },
-  {
-    "id": "theatlantic-com-magazine-archive-2022-05-social-media-democracy-trust-babel-629369",
-    "title": "Why the past 10 years of American life have been uniquely stupid",
-    "excerpt": "It’s not just a phase.",
-    "author": "pseudolus",
-    "sourceSlug": "theatlantic-com",
-    "sourceName": "The Atlantic",
-    "url": "https://www.theatlantic.com/magazine/archive/2022/05/social-media-democracy-trust-babel/629369",
-    "publishedAt": "2022-04-11T17:48:52Z",
-    "category": "Ideas",
-    "readingMinutes": 4,
-    "likes": 534,
-    "comments": 488,
-    "engagementScore": 1510,
-    "coverImage": "https://cdn.theatlantic.com/thumbor/oAxsoBDviI9f36BftuX78cFlp-Q=/0x313:2410x1568/1200x625/media/img/2022/04/FF_02Lead_art/original.jpg",
-    "thumbnailUrl": "https://cdn.theatlantic.com/thumbor/oAxsoBDviI9f36BftuX78cFlp-Q=/0x313:2410x1568/1200x625/media/img/2022/04/FF_02Lead_art/original.jpg",
-    "platforms": {
-      "hn": {
-        "points": 534,
-        "comments": 488,
-        "itemUrl": "https://news.ycombinator.com/item?id=30992322"
       }
     }
   }
