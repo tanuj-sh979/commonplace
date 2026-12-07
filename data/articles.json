@@ -1322,14 +1322,14 @@
     "publishedAt": "2026-12-02T12:37:23Z",
     "category": "Creativity",
     "readingMinutes": 5,
-    "likes": 1087,
+    "likes": 1091,
     "comments": 459,
-    "engagementScore": 2005,
+    "engagementScore": 2009,
     "coverImage": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
     "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
     "platforms": {
       "hn": {
-        "points": 1087,
+        "points": 1091,
         "comments": 459,
         "itemUrl": "https://news.ycombinator.com/item?id=50728302"
       }
@@ -1802,6 +1802,30 @@
     }
   },
   {
+    "id": "noemamag-com-intellectual-debt-after-generative-ai",
+    "title": "Intellectual Debt After Generative AI | NOEMA",
+    "excerpt": "Who bears the cost when people and institutions stop cultivating real expertise?",
+    "author": "theanonymousone",
+    "sourceSlug": "noemamag-com",
+    "sourceName": "NOEMA",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+    "publishedAt": "2026-12-04T07:24:44Z",
+    "category": "Original Thinking",
+    "readingMinutes": 5,
+    "likes": 729,
+    "comments": 489,
+    "engagementScore": 1707,
+    "coverImage": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+    "thumbnailUrl": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+    "platforms": {
+      "hn": {
+        "points": 729,
+        "comments": 489,
+        "itemUrl": "https://news.ycombinator.com/item?id=50757517"
+      }
+    }
+  },
+  {
     "id": "newyorker-com-magazine-2014-07-21-one-of-a-kind-2",
     "title": "Thanks, HN: You helped discover a disease and save lives",
     "excerpt": "What do you do if your child has a condition that is new to science?",
@@ -1844,30 +1868,6 @@
         "points": 1275,
         "comments": 207,
         "itemUrl": "https://news.ycombinator.com/item?id=6041765"
-      }
-    }
-  },
-  {
-    "id": "noemamag-com-intellectual-debt-after-generative-ai",
-    "title": "Intellectual Debt After Generative AI | NOEMA",
-    "excerpt": "Who bears the cost when people and institutions stop cultivating real expertise?",
-    "author": "theanonymousone",
-    "sourceSlug": "noemamag-com",
-    "sourceName": "NOEMA",
-    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
-    "publishedAt": "2026-12-04T07:24:44Z",
-    "category": "Original Thinking",
-    "readingMinutes": 5,
-    "likes": 709,
-    "comments": 480,
-    "engagementScore": 1669,
-    "coverImage": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
-    "thumbnailUrl": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
-    "platforms": {
-      "hn": {
-        "points": 709,
-        "comments": 480,
-        "itemUrl": "https://news.ycombinator.com/item?id=50757517"
       }
     }
   },
@@ -4988,6 +4988,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-drj97tmuiwf3e9xya-anthropic-is-not-living-up-to-its-ideals",
+    "title": "Anthropic is not living up to its ideals — LessWrong",
+    "excerpt": "I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…",
+    "author": "eatitraw",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "publishedAt": "2026-12-05T20:43:01Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 407,
+    "comments": 290,
+    "engagementScore": 987,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+    "platforms": {
+      "hn": {
+        "points": 407,
+        "comments": 290,
+        "itemUrl": "https://news.ycombinator.com/item?id=50777628"
+      }
+    }
+  },
+  {
     "id": "kk-org-thetechnium-1000-true-fans",
     "title": "1,000 True Fans (2008)",
     "excerpt": "This is an edited, updated version of an essay I wrote in 2008 when this now popular idea was embryonic and ragged. I recently rewrote it to convey the core ideas, minus out-of-date details. This revisited essay appears in Tim … Continue reading →",
@@ -5584,6 +5608,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-7wzwulp3hhyblmkfo-models-can-communicate-via-inference-servers-despite-being",
+    "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed — LessWrong",
+    "excerpt": "TL;DR * Two agents running on the same inference server can reliably communicate, even if they cannot send each other messages or access the same fi…",
+    "author": "gmays",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
+    "publishedAt": "2026-11-25T02:34:21Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 469,
+    "comments": 218,
+    "engagementScore": 905,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/7wzWuLP3HhyBLmKfo/ilkdsamuxja1dvu4uah2",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/7wzWuLP3HhyBLmKfo/ilkdsamuxja1dvu4uah2",
+    "platforms": {
+      "hn": {
+        "points": 469,
+        "comments": 218,
+        "itemUrl": "https://news.ycombinator.com/item?id=50637686"
+      }
+    }
+  },
+  {
     "id": "slatestarcodex-com-2019-06-03-repost-epistemic-learned-helplessness",
     "title": "Epistemic Learned Helplessness (2019)",
     "excerpt": "",
@@ -5606,30 +5654,6 @@
     }
   },
   {
-    "id": "lesswrong-com-posts-7wzwulp3hhyblmkfo-models-can-communicate-via-inference-servers-despite-being",
-    "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed — LessWrong",
-    "excerpt": "TL;DR * Two agents running on the same inference server can reliably communicate, even if they cannot send each other messages or access the same fi…",
-    "author": "gmays",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
-    "publishedAt": "2026-11-25T02:34:21Z",
-    "category": "Learning",
-    "readingMinutes": 5,
-    "likes": 468,
-    "comments": 218,
-    "engagementScore": 904,
-    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/7wzWuLP3HhyBLmKfo/ilkdsamuxja1dvu4uah2",
-    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/7wzWuLP3HhyBLmKfo/ilkdsamuxja1dvu4uah2",
-    "platforms": {
-      "hn": {
-        "points": 468,
-        "comments": 218,
-        "itemUrl": "https://news.ycombinator.com/item?id=50637686"
-      }
-    }
-  },
-  {
     "id": "aeon-co-videos-witness-the-majesty-of-moths-taking-flight-at-6000-frames-per-second",
     "title": "Moths in slow motion [video]",
     "excerpt": "",
@@ -5648,30 +5672,6 @@
         "points": 661,
         "comments": 120,
         "itemUrl": "https://news.ycombinator.com/item?id=28785117"
-      }
-    }
-  },
-  {
-    "id": "lesswrong-com-posts-drj97tmuiwf3e9xya-anthropic-is-not-living-up-to-its-ideals",
-    "title": "Anthropic is not living up to its ideals — LessWrong",
-    "excerpt": "I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…",
-    "author": "eatitraw",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-    "publishedAt": "2026-12-05T20:43:01Z",
-    "category": "Learning",
-    "readingMinutes": 5,
-    "likes": 380,
-    "comments": 260,
-    "engagementScore": 900,
-    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
-    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
-    "platforms": {
-      "hn": {
-        "points": 380,
-        "comments": 260,
-        "itemUrl": "https://news.ycombinator.com/item?id=50777628"
       }
     }
   },
@@ -8900,28 +8900,6 @@
     }
   },
   {
-    "id": "lesswrong-com-posts-st6nxfxso6z9xjs7o-nuclear-war-is-unlikely-to-cause-human-extinction",
-    "title": "Nuclear war is unlikely to cause human extinction?",
-    "excerpt": "",
-    "author": "wellokthen",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/sT6NxFxso6Z9xjS7o/nuclear-war-is-unlikely-to-cause-human-extinction",
-    "publishedAt": "2020-11-12T21:47:17Z",
-    "category": "Learning",
-    "readingMinutes": 4,
-    "likes": 161,
-    "comments": 261,
-    "engagementScore": 683,
-    "platforms": {
-      "hn": {
-        "points": 161,
-        "comments": 261,
-        "itemUrl": "https://news.ycombinator.com/item?id=25075527"
-      }
-    }
-  },
-  {
     "id": "astralcodexten-com-p-defying-cavity-lantern-bioworks-faq",
     "title": "A genetically modified bacterium that outcompetes bacteria causing tooth decay",
     "excerpt": "",
@@ -10116,6 +10094,30 @@
         "points": 182,
         "comments": 212,
         "itemUrl": "https://news.ycombinator.com/item?id=41780328"
+      }
+    }
+  },
+  {
+    "id": "lesswrong-com-posts-jgprrqnrhqendmtcy-i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+    "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus — LessWrong",
+    "excerpt": "I failed. • The bounty I really earnestly wanted to win. (source) …",
+    "author": "eatitraw",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+    "publishedAt": "2026-12-07T03:19:31Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 228,
+    "comments": 188,
+    "engagementScore": 604,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/us8svn52bvebflcsfy5f",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/us8svn52bvebflcsfy5f",
+    "platforms": {
+      "hn": {
+        "points": 228,
+        "comments": 188,
+        "itemUrl": "https://news.ycombinator.com/item?id=50790598"
       }
     }
   },

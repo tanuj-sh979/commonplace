@@ -1322,14 +1322,14 @@
     "publishedAt": "2026-12-02T12:37:23Z",
     "category": "Creativity",
     "readingMinutes": 5,
-    "likes": 1087,
+    "likes": 1091,
     "comments": 459,
-    "engagementScore": 2005,
+    "engagementScore": 2009,
     "coverImage": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
     "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
     "platforms": {
       "hn": {
-        "points": 1087,
+        "points": 1091,
         "comments": 459,
         "itemUrl": "https://news.ycombinator.com/item?id=50728302"
       }
@@ -1802,6 +1802,30 @@
     }
   },
   {
+    "id": "noemamag-com-intellectual-debt-after-generative-ai",
+    "title": "Intellectual Debt After Generative AI | NOEMA",
+    "excerpt": "Who bears the cost when people and institutions stop cultivating real expertise?",
+    "author": "theanonymousone",
+    "sourceSlug": "noemamag-com",
+    "sourceName": "NOEMA",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+    "publishedAt": "2026-12-04T07:24:44Z",
+    "category": "Original Thinking",
+    "readingMinutes": 5,
+    "likes": 729,
+    "comments": 489,
+    "engagementScore": 1707,
+    "coverImage": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+    "thumbnailUrl": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+    "platforms": {
+      "hn": {
+        "points": 729,
+        "comments": 489,
+        "itemUrl": "https://news.ycombinator.com/item?id=50757517"
+      }
+    }
+  },
+  {
     "id": "newyorker-com-magazine-2014-07-21-one-of-a-kind-2",
     "title": "Thanks, HN: You helped discover a disease and save lives",
     "excerpt": "What do you do if your child has a condition that is new to science?",
@@ -1844,30 +1868,6 @@
         "points": 1275,
         "comments": 207,
         "itemUrl": "https://news.ycombinator.com/item?id=6041765"
-      }
-    }
-  },
-  {
-    "id": "noemamag-com-intellectual-debt-after-generative-ai",
-    "title": "Intellectual Debt After Generative AI | NOEMA",
-    "excerpt": "Who bears the cost when people and institutions stop cultivating real expertise?",
-    "author": "theanonymousone",
-    "sourceSlug": "noemamag-com",
-    "sourceName": "NOEMA",
-    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
-    "publishedAt": "2026-12-04T07:24:44Z",
-    "category": "Original Thinking",
-    "readingMinutes": 5,
-    "likes": 709,
-    "comments": 480,
-    "engagementScore": 1669,
-    "coverImage": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
-    "thumbnailUrl": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
-    "platforms": {
-      "hn": {
-        "points": 709,
-        "comments": 480,
-        "itemUrl": "https://news.ycombinator.com/item?id=50757517"
       }
     }
   },
