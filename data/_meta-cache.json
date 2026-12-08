@@ -12080,5 +12080,25 @@
     "author": "",
     "canonical": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
     "fetchedAt": "2026-12-07T19:49:42.247Z"
+  },
+  "https://experimental-history.com/p/life-has-seven-secrets-but-i-can": {
+    "title": "Life has seven secrets but I can only remember one at a time",
+    "excerpt": "OR: putting the me in lobotomy",
+    "coverImage": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
+    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
+    "sourceName": "",
+    "author": "Adam Mastroianni",
+    "canonical": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+    "fetchedAt": "2026-12-08T18:41:45.371Z"
+  },
+  "https://lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end": {
+    "title": "Donald Knuth, Near The End — LessWrong",
+    "excerpt": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program…",
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+    "sourceName": "",
+    "author": "",
+    "canonical": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "fetchedAt": "2026-12-08T18:41:45.585Z"
   }
 }
