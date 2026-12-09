@@ -966,6 +966,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-g4frpj6s9joahskwk-donald-knuth-near-the-end",
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "excerpt": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program…",
+    "author": "encyclopedism",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "publishedAt": "2026-12-08T14:48:53Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 1066,
+    "comments": 664,
+    "engagementScore": 2394,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+    "platforms": {
+      "hn": {
+        "points": 1066,
+        "comments": 664,
+        "itemUrl": "https://news.ycombinator.com/item?id=50809071"
+      }
+    }
+  },
+  {
     "id": "newyorker-com-culture-infinite-scroll-mark-zuckerberg-says-social-media-is-over",
     "title": "Mark Zuckerberg says social media is over",
     "excerpt": "During testimony at Meta’s antitrust trial, the Facebook founder’s argument was, in so many words, that platforms like his are not what they used to be.",
@@ -1322,15 +1346,15 @@
     "publishedAt": "2026-12-02T12:37:23Z",
     "category": "Creativity",
     "readingMinutes": 5,
-    "likes": 1095,
-    "comments": 459,
-    "engagementScore": 2013,
+    "likes": 1096,
+    "comments": 460,
+    "engagementScore": 2016,
     "coverImage": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
     "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
     "platforms": {
       "hn": {
-        "points": 1095,
-        "comments": 459,
+        "points": 1096,
+        "comments": 460,
         "itemUrl": "https://news.ycombinator.com/item?id=50728302"
       }
     }
@@ -1732,6 +1756,30 @@
     }
   },
   {
+    "id": "noemamag-com-intellectual-debt-after-generative-ai",
+    "title": "Intellectual Debt After Generative AI | NOEMA",
+    "excerpt": "Who bears the cost when people and institutions stop cultivating real expertise?",
+    "author": "theanonymousone",
+    "sourceSlug": "noemamag-com",
+    "sourceName": "NOEMA",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+    "publishedAt": "2026-12-04T07:24:44Z",
+    "category": "Original Thinking",
+    "readingMinutes": 5,
+    "likes": 744,
+    "comments": 499,
+    "engagementScore": 1742,
+    "coverImage": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+    "thumbnailUrl": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+    "platforms": {
+      "hn": {
+        "points": 744,
+        "comments": 499,
+        "itemUrl": "https://news.ycombinator.com/item?id=50757517"
+      }
+    }
+  },
+  {
     "id": "paulgraham-com-re-html",
     "title": "The Refragmentation",
     "excerpt": "",
@@ -1750,30 +1798,6 @@
         "points": 852,
         "comments": 444,
         "itemUrl": "https://news.ycombinator.com/item?id=10826836"
-      }
-    }
-  },
-  {
-    "id": "noemamag-com-intellectual-debt-after-generative-ai",
-    "title": "Intellectual Debt After Generative AI | NOEMA",
-    "excerpt": "Who bears the cost when people and institutions stop cultivating real expertise?",
-    "author": "theanonymousone",
-    "sourceSlug": "noemamag-com",
-    "sourceName": "NOEMA",
-    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
-    "publishedAt": "2026-12-04T07:24:44Z",
-    "category": "Original Thinking",
-    "readingMinutes": 5,
-    "likes": 739,
-    "comments": 499,
-    "engagementScore": 1737,
-    "coverImage": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
-    "thumbnailUrl": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
-    "platforms": {
-      "hn": {
-        "points": 739,
-        "comments": 499,
-        "itemUrl": "https://news.ycombinator.com/item?id=50757517"
       }
     }
   },
@@ -2288,30 +2312,6 @@
         "points": 554,
         "comments": 488,
         "itemUrl": "https://news.ycombinator.com/item?id=36741910"
-      }
-    }
-  },
-  {
-    "id": "theatlantic-com-technology-2026-01-america-polymarket-disaster-685662",
-    "title": "Prediction markets are ushering in a world in which news becomes about gambling",
-    "excerpt": "Why are the media obsessed with prediction markets?",
-    "author": "krustyburger",
-    "sourceSlug": "theatlantic-com",
-    "sourceName": "The Atlantic",
-    "url": "https://www.theatlantic.com/technology/2026/01/america-polymarket-disaster/685662",
-    "publishedAt": "2026-01-18T18:20:25Z",
-    "category": "Ideas",
-    "readingMinutes": 5,
-    "likes": 515,
-    "comments": 498,
-    "engagementScore": 1511,
-    "coverImage": "https://cdn.theatlantic.com/thumbor/I5wWjNF4ky3QS4mzFHeuW72zBQM=/0x61:2876x1559/1200x625/media/img/mt/2026/01/20260116_polymarket/original.jpg",
-    "thumbnailUrl": "https://cdn.theatlantic.com/thumbor/I5wWjNF4ky3QS4mzFHeuW72zBQM=/0x61:2876x1559/1200x625/media/img/mt/2026/01/20260116_polymarket/original.jpg",
-    "platforms": {
-      "hn": {
-        "points": 515,
-        "comments": 498,
-        "itemUrl": "https://news.ycombinator.com/item?id=46670524"
       }
     }
   }

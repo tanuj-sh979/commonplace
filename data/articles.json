@@ -966,6 +966,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-g4frpj6s9joahskwk-donald-knuth-near-the-end",
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "excerpt": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program…",
+    "author": "encyclopedism",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "publishedAt": "2026-12-08T14:48:53Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 1066,
+    "comments": 664,
+    "engagementScore": 2394,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+    "platforms": {
+      "hn": {
+        "points": 1066,
+        "comments": 664,
+        "itemUrl": "https://news.ycombinator.com/item?id=50809071"
+      }
+    }
+  },
+  {
     "id": "newyorker-com-culture-infinite-scroll-mark-zuckerberg-says-social-media-is-over",
     "title": "Mark Zuckerberg says social media is over",
     "excerpt": "During testimony at Meta’s antitrust trial, the Facebook founder’s argument was, in so many words, that platforms like his are not what they used to be.",
@@ -1322,15 +1346,15 @@
     "publishedAt": "2026-12-02T12:37:23Z",
     "category": "Creativity",
     "readingMinutes": 5,
-    "likes": 1095,
-    "comments": 459,
-    "engagementScore": 2013,
+    "likes": 1096,
+    "comments": 460,
+    "engagementScore": 2016,
     "coverImage": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
     "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
     "platforms": {
       "hn": {
-        "points": 1095,
-        "comments": 459,
+        "points": 1096,
+        "comments": 460,
         "itemUrl": "https://news.ycombinator.com/item?id=50728302"
       }
     }
@@ -1732,6 +1756,30 @@
     }
   },
   {
+    "id": "noemamag-com-intellectual-debt-after-generative-ai",
+    "title": "Intellectual Debt After Generative AI | NOEMA",
+    "excerpt": "Who bears the cost when people and institutions stop cultivating real expertise?",
+    "author": "theanonymousone",
+    "sourceSlug": "noemamag-com",
+    "sourceName": "NOEMA",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+    "publishedAt": "2026-12-04T07:24:44Z",
+    "category": "Original Thinking",
+    "readingMinutes": 5,
+    "likes": 744,
+    "comments": 499,
+    "engagementScore": 1742,
+    "coverImage": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+    "thumbnailUrl": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+    "platforms": {
+      "hn": {
+        "points": 744,
+        "comments": 499,
+        "itemUrl": "https://news.ycombinator.com/item?id=50757517"
+      }
+    }
+  },
+  {
     "id": "paulgraham-com-re-html",
     "title": "The Refragmentation",
     "excerpt": "",
@@ -1750,30 +1798,6 @@
         "points": 852,
         "comments": 444,
         "itemUrl": "https://news.ycombinator.com/item?id=10826836"
-      }
-    }
-  },
-  {
-    "id": "noemamag-com-intellectual-debt-after-generative-ai",
-    "title": "Intellectual Debt After Generative AI | NOEMA",
-    "excerpt": "Who bears the cost when people and institutions stop cultivating real expertise?",
-    "author": "theanonymousone",
-    "sourceSlug": "noemamag-com",
-    "sourceName": "NOEMA",
-    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
-    "publishedAt": "2026-12-04T07:24:44Z",
-    "category": "Original Thinking",
-    "readingMinutes": 5,
-    "likes": 739,
-    "comments": 499,
-    "engagementScore": 1737,
-    "coverImage": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
-    "thumbnailUrl": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
-    "platforms": {
-      "hn": {
-        "points": 739,
-        "comments": 499,
-        "itemUrl": "https://news.ycombinator.com/item?id=50757517"
       }
     }
   },
@@ -4999,14 +5023,14 @@
     "category": "Learning",
     "readingMinutes": 5,
     "likes": 409,
-    "comments": 291,
-    "engagementScore": 991,
+    "comments": 292,
+    "engagementScore": 993,
     "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
     "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
     "platforms": {
       "hn": {
         "points": 409,
-        "comments": 291,
+        "comments": 292,
         "itemUrl": "https://news.ycombinator.com/item?id=50777628"
       }
     }
@@ -5387,12 +5411,12 @@
     "category": "Creativity",
     "readingMinutes": 4,
     "likes": 467,
-    "comments": 228,
-    "engagementScore": 923,
+    "comments": 229,
+    "engagementScore": 925,
     "platforms": {
       "hn": {
         "points": 467,
-        "comments": 228,
+        "comments": 229,
         "itemUrl": "https://news.ycombinator.com/item?id=49979845"
       }
     }
@@ -6370,30 +6394,6 @@
         "points": 639,
         "comments": 107,
         "itemUrl": "https://news.ycombinator.com/item?id=8383158"
-      }
-    }
-  },
-  {
-    "id": "lesswrong-com-posts-g4frpj6s9joahskwk-donald-knuth-near-the-end",
-    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-    "excerpt": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program…",
-    "author": "encyclopedism",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-    "publishedAt": "2026-12-08T14:48:53Z",
-    "category": "Learning",
-    "readingMinutes": 5,
-    "likes": 351,
-    "comments": 251,
-    "engagementScore": 853,
-    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
-    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
-    "platforms": {
-      "hn": {
-        "points": 351,
-        "comments": 251,
-        "itemUrl": "https://news.ycombinator.com/item?id=50809071"
       }
     }
   },
@@ -9268,6 +9268,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-jgprrqnrhqendmtcy-i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+    "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus — LessWrong",
+    "excerpt": "I failed. • The bounty I really earnestly wanted to win. (source) …",
+    "author": "eatitraw",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+    "publishedAt": "2026-12-07T03:19:31Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 245,
+    "comments": 209,
+    "engagementScore": 663,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/us8svn52bvebflcsfy5f",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/us8svn52bvebflcsfy5f",
+    "platforms": {
+      "hn": {
+        "points": 245,
+        "comments": 209,
+        "itemUrl": "https://news.ycombinator.com/item?id=50790598"
+      }
+    }
+  },
+  {
     "id": "noemamag-com-a-radical-new-proposal-for-how-mind-emerges-from-matter",
     "title": "A Radical New Proposal For How Mind Emerges From Matter | NOEMA",
     "excerpt": "If we could stop bickering about which creatures do or don’t deserve to be called smart, an emerging movement of scientists and philosophers argue that we might discover fundamental elements of intelligence that are common to all life.",
@@ -9312,30 +9336,6 @@
         "points": 393,
         "comments": 133,
         "itemUrl": "https://news.ycombinator.com/item?id=45809193"
-      }
-    }
-  },
-  {
-    "id": "lesswrong-com-posts-jgprrqnrhqendmtcy-i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-    "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus — LessWrong",
-    "excerpt": "I failed. • The bounty I really earnestly wanted to win. (source) …",
-    "author": "eatitraw",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-    "publishedAt": "2026-12-07T03:19:31Z",
-    "category": "Learning",
-    "readingMinutes": 5,
-    "likes": 244,
-    "comments": 207,
-    "engagementScore": 658,
-    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/us8svn52bvebflcsfy5f",
-    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/us8svn52bvebflcsfy5f",
-    "platforms": {
-      "hn": {
-        "points": 244,
-        "comments": 207,
-        "itemUrl": "https://news.ycombinator.com/item?id=50790598"
       }
     }
   },
@@ -10212,6 +10212,30 @@
         "points": 320,
         "comments": 141,
         "itemUrl": "https://news.ycombinator.com/item?id=15681358"
+      }
+    }
+  },
+  {
+    "id": "experimental-history-com-p-life-has-seven-secrets-but-i-can",
+    "title": "Life has seven secrets but I can only remember one at a time",
+    "excerpt": "OR: putting the me in lobotomy",
+    "author": "rafaelc",
+    "sourceSlug": "experimental-history-com",
+    "sourceName": "Experimental History",
+    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+    "publishedAt": "2026-12-08T16:36:12Z",
+    "category": "Original Thinking",
+    "readingMinutes": 5,
+    "likes": 357,
+    "comments": 122,
+    "engagementScore": 601,
+    "coverImage": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
+    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
+    "platforms": {
+      "hn": {
+        "points": 357,
+        "comments": 122,
+        "itemUrl": "https://news.ycombinator.com/item?id=50810573"
       }
     }
   },
@@ -27408,30 +27432,6 @@
         "points": 26,
         "comments": 6,
         "itemUrl": "https://news.ycombinator.com/item?id=47332108"
-      }
-    }
-  },
-  {
-    "id": "experimental-history-com-p-life-has-seven-secrets-but-i-can",
-    "title": "Life has seven secrets but I can only remember one at a time",
-    "excerpt": "OR: putting the me in lobotomy",
-    "author": "rafaelc",
-    "sourceSlug": "experimental-history-com",
-    "sourceName": "Experimental History",
-    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-    "publishedAt": "2026-12-08T16:36:12Z",
-    "category": "Original Thinking",
-    "readingMinutes": 5,
-    "likes": 30,
-    "comments": 4,
-    "engagementScore": 38,
-    "coverImage": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
-    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
-    "platforms": {
-      "hn": {
-        "points": 30,
-        "comments": 4,
-        "itemUrl": "https://news.ycombinator.com/item?id=50810573"
       }
     }
   },
