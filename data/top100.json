@@ -876,6 +876,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-g4frpj6s9joahskwk-donald-knuth-near-the-end",
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "excerpt": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program…",
+    "author": "encyclopedism",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "publishedAt": "2026-12-08T14:48:53Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 1102,
+    "comments": 677,
+    "engagementScore": 2456,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+    "platforms": {
+      "hn": {
+        "points": 1102,
+        "comments": 677,
+        "itemUrl": "https://news.ycombinator.com/item?id=50809071"
+      }
+    }
+  },
+  {
     "id": "theatlantic-com-science-archive-2020-06-america-giving-up-on-pandemic-612796",
     "title": "America is giving up on the pandemic?",
     "excerpt": "Businesses are reopening. Protests are erupting nationwide. But the virus isn’t done with us.",
@@ -962,30 +986,6 @@
         "points": 1289,
         "comments": 567,
         "itemUrl": "https://news.ycombinator.com/item?id=6986797"
-      }
-    }
-  },
-  {
-    "id": "lesswrong-com-posts-g4frpj6s9joahskwk-donald-knuth-near-the-end",
-    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-    "excerpt": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program…",
-    "author": "encyclopedism",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-    "publishedAt": "2026-12-08T14:48:53Z",
-    "category": "Learning",
-    "readingMinutes": 5,
-    "likes": 1066,
-    "comments": 664,
-    "engagementScore": 2394,
-    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
-    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
-    "platforms": {
-      "hn": {
-        "points": 1066,
-        "comments": 664,
-        "itemUrl": "https://news.ycombinator.com/item?id=50809071"
       }
     }
   },
@@ -1346,14 +1346,14 @@
     "publishedAt": "2026-12-02T12:37:23Z",
     "category": "Creativity",
     "readingMinutes": 5,
-    "likes": 1096,
+    "likes": 1097,
     "comments": 460,
-    "engagementScore": 2016,
+    "engagementScore": 2017,
     "coverImage": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
     "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
     "platforms": {
       "hn": {
-        "points": 1096,
+        "points": 1097,
         "comments": 460,
         "itemUrl": "https://news.ycombinator.com/item?id=50728302"
       }
@@ -1766,15 +1766,15 @@
     "publishedAt": "2026-12-04T07:24:44Z",
     "category": "Original Thinking",
     "readingMinutes": 5,
-    "likes": 744,
-    "comments": 499,
-    "engagementScore": 1742,
+    "likes": 748,
+    "comments": 500,
+    "engagementScore": 1748,
     "coverImage": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
     "thumbnailUrl": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
     "platforms": {
       "hn": {
-        "points": 744,
-        "comments": 499,
+        "points": 748,
+        "comments": 500,
         "itemUrl": "https://news.ycombinator.com/item?id=50757517"
       }
     }

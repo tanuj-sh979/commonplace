@@ -876,6 +876,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-g4frpj6s9joahskwk-donald-knuth-near-the-end",
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "excerpt": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program…",
+    "author": "encyclopedism",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "publishedAt": "2026-12-08T14:48:53Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 1102,
+    "comments": 677,
+    "engagementScore": 2456,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+    "platforms": {
+      "hn": {
+        "points": 1102,
+        "comments": 677,
+        "itemUrl": "https://news.ycombinator.com/item?id=50809071"
+      }
+    }
+  },
+  {
     "id": "theatlantic-com-science-archive-2020-06-america-giving-up-on-pandemic-612796",
     "title": "America is giving up on the pandemic?",
     "excerpt": "Businesses are reopening. Protests are erupting nationwide. But the virus isn’t done with us.",
@@ -962,30 +986,6 @@
         "points": 1289,
         "comments": 567,
         "itemUrl": "https://news.ycombinator.com/item?id=6986797"
-      }
-    }
-  },
-  {
-    "id": "lesswrong-com-posts-g4frpj6s9joahskwk-donald-knuth-near-the-end",
-    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-    "excerpt": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program…",
-    "author": "encyclopedism",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-    "publishedAt": "2026-12-08T14:48:53Z",
-    "category": "Learning",
-    "readingMinutes": 5,
-    "likes": 1066,
-    "comments": 664,
-    "engagementScore": 2394,
-    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
-    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
-    "platforms": {
-      "hn": {
-        "points": 1066,
-        "comments": 664,
-        "itemUrl": "https://news.ycombinator.com/item?id=50809071"
       }
     }
   },
@@ -1346,14 +1346,14 @@
     "publishedAt": "2026-12-02T12:37:23Z",
     "category": "Creativity",
     "readingMinutes": 5,
-    "likes": 1096,
+    "likes": 1097,
     "comments": 460,
-    "engagementScore": 2016,
+    "engagementScore": 2017,
     "coverImage": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
     "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
     "platforms": {
       "hn": {
-        "points": 1096,
+        "points": 1097,
         "comments": 460,
         "itemUrl": "https://news.ycombinator.com/item?id=50728302"
       }
@@ -1766,15 +1766,15 @@
     "publishedAt": "2026-12-04T07:24:44Z",
     "category": "Original Thinking",
     "readingMinutes": 5,
-    "likes": 744,
-    "comments": 499,
-    "engagementScore": 1742,
+    "likes": 748,
+    "comments": 500,
+    "engagementScore": 1748,
     "coverImage": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
     "thumbnailUrl": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
     "platforms": {
       "hn": {
-        "points": 744,
-        "comments": 499,
+        "points": 748,
+        "comments": 500,
         "itemUrl": "https://news.ycombinator.com/item?id=50757517"
       }
     }
@@ -3808,6 +3808,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-f9pajmlmbyzmwzydv-q3-5-timelines-update-looks-like-the-intelligence-explosion",
+    "title": "Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All — LessWrong",
+    "excerpt": "We want to get this post out quickly given the urgency of the topic. It’s possible that there are some errors in the modeling, but we think it’s very…",
+    "author": "OccamsMirror",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
+    "publishedAt": "2026-12-09T13:08:53Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 270,
+    "comments": 450,
+    "engagementScore": 1170,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/f9PajMLmBYzmWzyDv/zr1kswltxwetuwrnqpyc",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/f9PajMLmBYzmWzyDv/zr1kswltxwetuwrnqpyc",
+    "platforms": {
+      "hn": {
+        "points": 270,
+        "comments": 450,
+        "itemUrl": "https://news.ycombinator.com/item?id=50822139"
+      }
+    }
+  },
+  {
     "id": "newyorker-com-magazine-2015-07-20-the-really-big-one",
     "title": "The Earthquake That Will Devastate the Pacific Northwest",
     "excerpt": "When the Cascadia fault line ruptures, it could be North America’s worst natural disaster in recorded history.",
@@ -4988,6 +5012,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-drj97tmuiwf3e9xya-anthropic-is-not-living-up-to-its-ideals",
+    "title": "Anthropic is not living up to its ideals — LessWrong",
+    "excerpt": "I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…",
+    "author": "eatitraw",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "publishedAt": "2026-12-05T20:43:01Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 409,
+    "comments": 293,
+    "engagementScore": 995,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+    "platforms": {
+      "hn": {
+        "points": 409,
+        "comments": 293,
+        "itemUrl": "https://news.ycombinator.com/item?id=50777628"
+      }
+    }
+  },
+  {
     "id": "newyorker-com-news-news-desk-how-an-elite-university-research-center-concealed-its-relationship-with-jeffrey-epstein",
     "title": "How an Élite University Research Center Concealed Its Relationship with Jeffrey Epstein",
     "excerpt": "New documents show that the M.I.T. Media Lab was aware of Epstein’s status as a convicted sex offender, and that Epstein directed contributions to the lab far exceeding the amounts M.I.T. has publicly admitted.",
@@ -5008,30 +5056,6 @@
         "points": 468,
         "comments": 263,
         "itemUrl": "https://news.ycombinator.com/item?id=20901572"
-      }
-    }
-  },
-  {
-    "id": "lesswrong-com-posts-drj97tmuiwf3e9xya-anthropic-is-not-living-up-to-its-ideals",
-    "title": "Anthropic is not living up to its ideals — LessWrong",
-    "excerpt": "I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…",
-    "author": "eatitraw",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-    "publishedAt": "2026-12-05T20:43:01Z",
-    "category": "Learning",
-    "readingMinutes": 5,
-    "likes": 409,
-    "comments": 292,
-    "engagementScore": 993,
-    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
-    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
-    "platforms": {
-      "hn": {
-        "points": 409,
-        "comments": 292,
-        "itemUrl": "https://news.ycombinator.com/item?id=50777628"
       }
     }
   },
@@ -9754,6 +9778,30 @@
     }
   },
   {
+    "id": "experimental-history-com-p-life-has-seven-secrets-but-i-can",
+    "title": "Life has seven secrets but I can only remember one at a time",
+    "excerpt": "OR: putting the me in lobotomy",
+    "author": "rafaelc",
+    "sourceSlug": "experimental-history-com",
+    "sourceName": "Experimental History",
+    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+    "publishedAt": "2026-12-08T16:36:12Z",
+    "category": "Original Thinking",
+    "readingMinutes": 5,
+    "likes": 370,
+    "comments": 129,
+    "engagementScore": 628,
+    "coverImage": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
+    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
+    "platforms": {
+      "hn": {
+        "points": 370,
+        "comments": 129,
+        "itemUrl": "https://news.ycombinator.com/item?id=50810573"
+      }
+    }
+  },
+  {
     "id": "slatestarcodex-com-2017-12-28-adderall-risks-much-more-than-you-wanted-to-know",
     "title": "Adderall Risks: Much More Than You Wanted to Know",
     "excerpt": "",
@@ -10146,6 +10194,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-lf49dfmfhwqj33zaj-patrick-collison-you-are-wrong-about-street-furniture",
+    "title": "Patrick Collison you are WRONG about street furniture!!! — LessWrong",
+    "excerpt": "I would like our public spaces to be more beautiful and comfortable. So would some other guys on the internet, but to me they seem pretty confused ab…",
+    "author": "BenPace",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+    "publishedAt": "2026-11-28T17:49:13Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 190,
+    "comments": 207,
+    "engagementScore": 604,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/vwpuysszkadaoz2czyok",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/vwpuysszkadaoz2czyok",
+    "platforms": {
+      "hn": {
+        "points": 190,
+        "comments": 207,
+        "itemUrl": "https://news.ycombinator.com/item?id=50680129"
+      }
+    }
+  },
+  {
     "id": "nautil-us-blog-a-letter-from-the-publisher-of-nautilus",
     "title": "A Letter from the Publisher of Nautilus",
     "excerpt": "",
@@ -10164,30 +10236,6 @@
         "points": 313,
         "comments": 145,
         "itemUrl": "https://news.ycombinator.com/item?id=15977166"
-      }
-    }
-  },
-  {
-    "id": "lesswrong-com-posts-lf49dfmfhwqj33zaj-patrick-collison-you-are-wrong-about-street-furniture",
-    "title": "Patrick Collison you are WRONG about street furniture!!! — LessWrong",
-    "excerpt": "I would like our public spaces to be more beautiful and comfortable. So would some other guys on the internet, but to me they seem pretty confused ab…",
-    "author": "BenPace",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
-    "publishedAt": "2026-11-28T17:49:13Z",
-    "category": "Learning",
-    "readingMinutes": 5,
-    "likes": 189,
-    "comments": 207,
-    "engagementScore": 603,
-    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/vwpuysszkadaoz2czyok",
-    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/vwpuysszkadaoz2czyok",
-    "platforms": {
-      "hn": {
-        "points": 189,
-        "comments": 207,
-        "itemUrl": "https://news.ycombinator.com/item?id=50680129"
       }
     }
   },
@@ -10212,30 +10260,6 @@
         "points": 320,
         "comments": 141,
         "itemUrl": "https://news.ycombinator.com/item?id=15681358"
-      }
-    }
-  },
-  {
-    "id": "experimental-history-com-p-life-has-seven-secrets-but-i-can",
-    "title": "Life has seven secrets but I can only remember one at a time",
-    "excerpt": "OR: putting the me in lobotomy",
-    "author": "rafaelc",
-    "sourceSlug": "experimental-history-com",
-    "sourceName": "Experimental History",
-    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-    "publishedAt": "2026-12-08T16:36:12Z",
-    "category": "Original Thinking",
-    "readingMinutes": 5,
-    "likes": 357,
-    "comments": 122,
-    "engagementScore": 601,
-    "coverImage": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
-    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
-    "platforms": {
-      "hn": {
-        "points": 357,
-        "comments": 122,
-        "itemUrl": "https://news.ycombinator.com/item?id=50810573"
       }
     }
   },
@@ -20992,28 +21016,6 @@
         "points": 119,
         "comments": 40,
         "itemUrl": "https://news.ycombinator.com/item?id=14103971"
-      }
-    }
-  },
-  {
-    "id": "lesswrong-com-lw-60y-action-and-habit",
-    "title": "Action and habit",
-    "excerpt": "",
-    "author": "te_platt",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://lesswrong.com/lw/60y/action_and_habit",
-    "publishedAt": "2011-06-02T15:49:45Z",
-    "category": "Learning",
-    "readingMinutes": 4,
-    "likes": 164,
-    "comments": 17,
-    "engagementScore": 198,
-    "platforms": {
-      "hn": {
-        "points": 164,
-        "comments": 17,
-        "itemUrl": "https://news.ycombinator.com/item?id=2612460"
       }
     }
   },
