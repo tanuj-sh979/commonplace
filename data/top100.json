@@ -832,6 +832,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-g4frpj6s9joahskwk-donald-knuth-near-the-end",
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "excerpt": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program…",
+    "author": "encyclopedism",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "publishedAt": "2026-12-08T14:48:53Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 1110,
+    "comments": 678,
+    "engagementScore": 2466,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+    "platforms": {
+      "hn": {
+        "points": 1110,
+        "comments": 678,
+        "itemUrl": "https://news.ycombinator.com/item?id=50809071"
+      }
+    }
+  },
+  {
     "id": "paulgraham-com-lesson-html",
     "title": "The Lesson to Unlearn",
     "excerpt": "",
@@ -872,30 +896,6 @@
         "points": 1466,
         "comments": 496,
         "itemUrl": "https://news.ycombinator.com/item?id=15741565"
-      }
-    }
-  },
-  {
-    "id": "lesswrong-com-posts-g4frpj6s9joahskwk-donald-knuth-near-the-end",
-    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-    "excerpt": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program…",
-    "author": "encyclopedism",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-    "publishedAt": "2026-12-08T14:48:53Z",
-    "category": "Learning",
-    "readingMinutes": 5,
-    "likes": 1102,
-    "comments": 677,
-    "engagementScore": 2456,
-    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
-    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
-    "platforms": {
-      "hn": {
-        "points": 1102,
-        "comments": 677,
-        "itemUrl": "https://news.ycombinator.com/item?id=50809071"
       }
     }
   },
@@ -1766,14 +1766,14 @@
     "publishedAt": "2026-12-04T07:24:44Z",
     "category": "Original Thinking",
     "readingMinutes": 5,
-    "likes": 748,
+    "likes": 750,
     "comments": 500,
-    "engagementScore": 1748,
+    "engagementScore": 1750,
     "coverImage": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
     "thumbnailUrl": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
     "platforms": {
       "hn": {
-        "points": 748,
+        "points": 750,
         "comments": 500,
         "itemUrl": "https://news.ycombinator.com/item?id=50757517"
       }
