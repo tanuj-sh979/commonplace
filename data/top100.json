@@ -794,14 +794,14 @@
     "publishedAt": "2026-12-08T14:48:53Z",
     "category": "Learning",
     "readingMinutes": 5,
-    "likes": 1116,
+    "likes": 1118,
     "comments": 684,
-    "engagementScore": 2484,
+    "engagementScore": 2486,
     "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
     "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
     "platforms": {
       "hn": {
-        "points": 1116,
+        "points": 1118,
         "comments": 684,
         "itemUrl": "https://news.ycombinator.com/item?id=50809071"
       }
@@ -1346,14 +1346,14 @@
     "publishedAt": "2026-12-02T12:37:23Z",
     "category": "Creativity",
     "readingMinutes": 5,
-    "likes": 1097,
+    "likes": 1098,
     "comments": 460,
-    "engagementScore": 2017,
+    "engagementScore": 2018,
     "coverImage": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
     "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
     "platforms": {
       "hn": {
-        "points": 1097,
+        "points": 1098,
         "comments": 460,
         "itemUrl": "https://news.ycombinator.com/item?id=50728302"
       }
@@ -1766,14 +1766,14 @@
     "publishedAt": "2026-12-04T07:24:44Z",
     "category": "Original Thinking",
     "readingMinutes": 5,
-    "likes": 750,
+    "likes": 753,
     "comments": 500,
-    "engagementScore": 1750,
+    "engagementScore": 1753,
     "coverImage": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
     "thumbnailUrl": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
     "platforms": {
       "hn": {
-        "points": 750,
+        "points": 753,
         "comments": 500,
         "itemUrl": "https://news.ycombinator.com/item?id=50757517"
       }
