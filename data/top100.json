@@ -1268,6 +1268,28 @@
     }
   },
   {
+    "id": "slatestarcodex-com-2018-08-29-bullst-jobs-part-1-of-e2-88-9e",
+    "title": "Bullshit Jobs",
+    "excerpt": "",
+    "author": "wyclif",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2018/08/29/bullst-jobs-part-1-of-%E2%88%9E",
+    "publishedAt": "2018-08-30T05:40:01Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 964,
+    "comments": 556,
+    "engagementScore": 2076,
+    "platforms": {
+      "hn": {
+        "points": 964,
+        "comments": 556,
+        "itemUrl": "https://news.ycombinator.com/item?id=17874320"
+      }
+    }
+  },
+  {
     "id": "theatlantic-com-family-archive-2022-04-marriage-problems-fight-dishes-629526",
     "title": "A dirty dish by the sink can be a big marriage problem",
     "excerpt": "The existence of love, trust, respect, and safety in a relationship is often dependent on moments you might write off as petty disagreements.",
@@ -1476,6 +1498,30 @@
         "points": 1032,
         "comments": 430,
         "itemUrl": "https://news.ycombinator.com/item?id=3686840"
+      }
+    }
+  },
+  {
+    "id": "slatestarcodex-com-2014-09-30-i-can-tolerate-anything-except-the-outgroup",
+    "title": "I can tolerate anything except the outgroup (2014)",
+    "excerpt": "[Content warning: Politics, religion, social justice, spoilers for “The Secret of Father Brown”. This isn’t especially original to me and I don’t claim anything more than to…",
+    "author": "anchpop",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2014/09/30/i-can-tolerate-anything-except-the-outgroup",
+    "publishedAt": "2023-09-06T15:39:50Z",
+    "category": "Original Thinking",
+    "readingMinutes": 5,
+    "likes": 706,
+    "comments": 584,
+    "engagementScore": 1874,
+    "coverImage": "https://slatestarcodex.com/wp-content/themes/two_column_pujugama/images/codex_spotlight.png",
+    "thumbnailUrl": "https://slatestarcodex.com/wp-content/themes/two_column_pujugama/images/codex_spotlight.png",
+    "platforms": {
+      "hn": {
+        "points": 706,
+        "comments": 584,
+        "itemUrl": "https://news.ycombinator.com/item?id=37406719"
       }
     }
   },
@@ -1896,30 +1942,6 @@
     }
   },
   {
-    "id": "slatestarcodex-com-2014-09-30-i-can-tolerate-anything-except-the-outgroup",
-    "title": "I can tolerate anything except the outgroup (2014)",
-    "excerpt": "[Content warning: Politics, religion, social justice, spoilers for “The Secret of Father Brown”. This isn’t especially original to me and I don’t claim anything more than to…",
-    "author": "anchpop",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2014/09/30/i-can-tolerate-anything-except-the-outgroup",
-    "publishedAt": "2023-09-06T15:39:50Z",
-    "category": "Original Thinking",
-    "readingMinutes": 5,
-    "likes": 575,
-    "comments": 540,
-    "engagementScore": 1655,
-    "coverImage": "https://slatestarcodex.com/wp-content/themes/two_column_pujugama/images/codex_spotlight.png",
-    "thumbnailUrl": "https://slatestarcodex.com/wp-content/themes/two_column_pujugama/images/codex_spotlight.png",
-    "platforms": {
-      "hn": {
-        "points": 575,
-        "comments": 540,
-        "itemUrl": "https://news.ycombinator.com/item?id=37406719"
-      }
-    }
-  },
-  {
     "id": "theatlantic-com-family-archive-2018-06-mr-rogers-neighborhood-talking-to-kids-562352",
     "title": "Mister Rogers had a simple set of rules for talking to children (2018)",
     "excerpt": "The TV legend possessed an extraordinary understanding of how kids make sense of language.",
@@ -2290,30 +2312,6 @@
         "points": 554,
         "comments": 488,
         "itemUrl": "https://news.ycombinator.com/item?id=36741910"
-      }
-    }
-  },
-  {
-    "id": "theatlantic-com-technology-2026-01-america-polymarket-disaster-685662",
-    "title": "Prediction markets are ushering in a world in which news becomes about gambling",
-    "excerpt": "Why are the media obsessed with prediction markets?",
-    "author": "krustyburger",
-    "sourceSlug": "theatlantic-com",
-    "sourceName": "The Atlantic",
-    "url": "https://www.theatlantic.com/technology/2026/01/america-polymarket-disaster/685662",
-    "publishedAt": "2026-01-18T18:20:25Z",
-    "category": "Ideas",
-    "readingMinutes": 5,
-    "likes": 515,
-    "comments": 498,
-    "engagementScore": 1511,
-    "coverImage": "https://cdn.theatlantic.com/thumbor/I5wWjNF4ky3QS4mzFHeuW72zBQM=/0x61:2876x1559/1200x625/media/img/mt/2026/01/20260116_polymarket/original.jpg",
-    "thumbnailUrl": "https://cdn.theatlantic.com/thumbor/I5wWjNF4ky3QS4mzFHeuW72zBQM=/0x61:2876x1559/1200x625/media/img/mt/2026/01/20260116_polymarket/original.jpg",
-    "platforms": {
-      "hn": {
-        "points": 515,
-        "comments": 498,
-        "itemUrl": "https://news.ycombinator.com/item?id=46670524"
       }
     }
   }

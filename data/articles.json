@@ -1268,6 +1268,28 @@
     }
   },
   {
+    "id": "slatestarcodex-com-2018-08-29-bullst-jobs-part-1-of-e2-88-9e",
+    "title": "Bullshit Jobs",
+    "excerpt": "",
+    "author": "wyclif",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2018/08/29/bullst-jobs-part-1-of-%E2%88%9E",
+    "publishedAt": "2018-08-30T05:40:01Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 964,
+    "comments": 556,
+    "engagementScore": 2076,
+    "platforms": {
+      "hn": {
+        "points": 964,
+        "comments": 556,
+        "itemUrl": "https://news.ycombinator.com/item?id=17874320"
+      }
+    }
+  },
+  {
     "id": "theatlantic-com-family-archive-2022-04-marriage-problems-fight-dishes-629526",
     "title": "A dirty dish by the sink can be a big marriage problem",
     "excerpt": "The existence of love, trust, respect, and safety in a relationship is often dependent on moments you might write off as petty disagreements.",
@@ -1476,6 +1498,30 @@
         "points": 1032,
         "comments": 430,
         "itemUrl": "https://news.ycombinator.com/item?id=3686840"
+      }
+    }
+  },
+  {
+    "id": "slatestarcodex-com-2014-09-30-i-can-tolerate-anything-except-the-outgroup",
+    "title": "I can tolerate anything except the outgroup (2014)",
+    "excerpt": "[Content warning: Politics, religion, social justice, spoilers for “The Secret of Father Brown”. This isn’t especially original to me and I don’t claim anything more than to…",
+    "author": "anchpop",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2014/09/30/i-can-tolerate-anything-except-the-outgroup",
+    "publishedAt": "2023-09-06T15:39:50Z",
+    "category": "Original Thinking",
+    "readingMinutes": 5,
+    "likes": 706,
+    "comments": 584,
+    "engagementScore": 1874,
+    "coverImage": "https://slatestarcodex.com/wp-content/themes/two_column_pujugama/images/codex_spotlight.png",
+    "thumbnailUrl": "https://slatestarcodex.com/wp-content/themes/two_column_pujugama/images/codex_spotlight.png",
+    "platforms": {
+      "hn": {
+        "points": 706,
+        "comments": 584,
+        "itemUrl": "https://news.ycombinator.com/item?id=37406719"
       }
     }
   },
@@ -1892,30 +1938,6 @@
         "points": 885,
         "comments": 388,
         "itemUrl": "https://news.ycombinator.com/item?id=32466823"
-      }
-    }
-  },
-  {
-    "id": "slatestarcodex-com-2014-09-30-i-can-tolerate-anything-except-the-outgroup",
-    "title": "I can tolerate anything except the outgroup (2014)",
-    "excerpt": "[Content warning: Politics, religion, social justice, spoilers for “The Secret of Father Brown”. This isn’t especially original to me and I don’t claim anything more than to…",
-    "author": "anchpop",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2014/09/30/i-can-tolerate-anything-except-the-outgroup",
-    "publishedAt": "2023-09-06T15:39:50Z",
-    "category": "Original Thinking",
-    "readingMinutes": 5,
-    "likes": 575,
-    "comments": 540,
-    "engagementScore": 1655,
-    "coverImage": "https://slatestarcodex.com/wp-content/themes/two_column_pujugama/images/codex_spotlight.png",
-    "thumbnailUrl": "https://slatestarcodex.com/wp-content/themes/two_column_pujugama/images/codex_spotlight.png",
-    "platforms": {
-      "hn": {
-        "points": 575,
-        "comments": 540,
-        "itemUrl": "https://news.ycombinator.com/item?id=37406719"
       }
     }
   },
@@ -4806,6 +4828,28 @@
     }
   },
   {
+    "id": "slatestarcodex-com-2015-12-24-how-bad-are-things",
+    "title": "How Bad Are Things? (2015)",
+    "excerpt": "",
+    "author": "lkrubner",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2015/12/24/how-bad-are-things",
+    "publishedAt": "2019-06-27T12:50:02Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 503,
+    "comments": 254,
+    "engagementScore": 1011,
+    "platforms": {
+      "hn": {
+        "points": 503,
+        "comments": 254,
+        "itemUrl": "https://news.ycombinator.com/item?id=20293908"
+      }
+    }
+  },
+  {
     "id": "paulgraham-com-patentpledge-html",
     "title": "The Patent Pledge",
     "excerpt": "",
@@ -5636,6 +5680,28 @@
     }
   },
   {
+    "id": "slatestarcodex-com-2019-06-03-repost-epistemic-learned-helplessness",
+    "title": "Epistemic Learned Helplessness (2019)",
+    "excerpt": "",
+    "author": "norswap",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2019/06/03/repost-epistemic-learned-helplessness",
+    "publishedAt": "2024-01-12T14:49:36Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 341,
+    "comments": 282,
+    "engagementScore": 905,
+    "platforms": {
+      "hn": {
+        "points": 341,
+        "comments": 282,
+        "itemUrl": "https://news.ycombinator.com/item?id=38968619"
+      }
+    }
+  },
+  {
     "id": "aeon-co-videos-witness-the-majesty-of-moths-taking-flight-at-6000-frames-per-second",
     "title": "Moths in slow motion [video]",
     "excerpt": "",
@@ -6242,6 +6308,28 @@
         "points": 503,
         "comments": 179,
         "itemUrl": "https://news.ycombinator.com/item?id=41917016"
+      }
+    }
+  },
+  {
+    "id": "slatestarcodex-com-2014-04-28-the-control-group-is-out-of-control",
+    "title": "The control group is out of control (2014)",
+    "excerpt": "",
+    "author": "stakkur",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2014/04/28/the-control-group-is-out-of-control",
+    "publishedAt": "2022-01-22T17:28:41Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 363,
+    "comments": 248,
+    "engagementScore": 859,
+    "platforms": {
+      "hn": {
+        "points": 363,
+        "comments": 248,
+        "itemUrl": "https://news.ycombinator.com/item?id=30038749"
       }
     }
   },
@@ -7494,6 +7582,28 @@
     }
   },
   {
+    "id": "slatestarcodex-com-2014-07-30-meditations-on-moloch",
+    "title": "Meditations on Moloch (2014)",
+    "excerpt": "",
+    "author": "dhh2106",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2014/07/30/meditations-on-moloch",
+    "publishedAt": "2023-03-19T17:48:51Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 447,
+    "comments": 159,
+    "engagementScore": 765,
+    "platforms": {
+      "hn": {
+        "points": 447,
+        "comments": 159,
+        "itemUrl": "https://news.ycombinator.com/item?id=35221609"
+      }
+    }
+  },
+  {
     "id": "kk-org-thetechnium-99-additional-bits-of-unsolicited-advice",
     "title": "99 Additional Bits of Unsolicited Advice",
     "excerpt": "UPDATE Several years ago on my 68th birthday I wrote up 68 bits of advice for my adult children, and posted them here. The bits were extremely popular, and they were widely shared by others. I was encouraged to write … Continue reading →",
@@ -7838,6 +7948,28 @@
         "points": 355,
         "comments": 189,
         "itemUrl": "https://news.ycombinator.com/item?id=23537283"
+      }
+    }
+  },
+  {
+    "id": "slatestarcodex-com-2017-08-29-my-irb-nightmare",
+    "title": "My Institutional Review Board Nightmare",
+    "excerpt": "",
+    "author": "apsec112",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2017/08/29/my-irb-nightmare",
+    "publishedAt": "2017-08-29T20:17:36Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 304,
+    "comments": 214,
+    "engagementScore": 732,
+    "platforms": {
+      "hn": {
+        "points": 304,
+        "comments": 214,
+        "itemUrl": "https://news.ycombinator.com/item?id=15127271"
       }
     }
   },
@@ -8532,6 +8664,28 @@
         "points": 471,
         "comments": 113,
         "itemUrl": "https://news.ycombinator.com/item?id=45806903"
+      }
+    }
+  },
+  {
+    "id": "slatestarcodex-com-2014-12-17-the-toxoplasma-of-rage",
+    "title": "The Toxoplasma of Rage (2014)",
+    "excerpt": "",
+    "author": "apsec112",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2014/12/17/the-toxoplasma-of-rage",
+    "publishedAt": "2020-07-28T04:52:03Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 267,
+    "comments": 214,
+    "engagementScore": 695,
+    "platforms": {
+      "hn": {
+        "points": 267,
+        "comments": 214,
+        "itemUrl": "https://news.ycombinator.com/item?id=23972391"
       }
     }
   },
@@ -9322,6 +9476,28 @@
     }
   },
   {
+    "id": "slatestarcodex-com-2018-01-08-fight-me-psychologists-birth-order-effects-exist-and-are-very-strong",
+    "title": "Birth Order Effects Exist and Are Strong",
+    "excerpt": "",
+    "author": "imartin2k",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2018/01/08/fight-me-psychologists-birth-order-effects-exist-and-are-very-strong",
+    "publishedAt": "2018-01-09T08:29:09Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 259,
+    "comments": 193,
+    "engagementScore": 645,
+    "platforms": {
+      "hn": {
+        "points": 259,
+        "comments": 193,
+        "itemUrl": "https://news.ycombinator.com/item?id=16104491"
+      }
+    }
+  },
+  {
     "id": "ribbonfarm-com-2010-08-09-how-to-take-a-walk",
     "title": "How to Take a Walk",
     "excerpt": "It was cool and mildly breezy around 8 PM today. So I went for a walk, and I noticed something. Though I passed a couple of hundred people, nobody else was…",
@@ -9464,28 +9640,6 @@
     }
   },
   {
-    "id": "slatestarcodex-com-2019-06-03-repost-epistemic-learned-helplessness",
-    "title": "Epistemic Learned Helplessness (2019)",
-    "excerpt": "",
-    "author": "gHeadphone",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2019/06/03/repost-epistemic-learned-helplessness",
-    "publishedAt": "2024-01-12T14:49:36Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 195,
-    "comments": 222,
-    "engagementScore": 639,
-    "platforms": {
-      "hn": {
-        "points": 195,
-        "comments": 222,
-        "itemUrl": "https://news.ycombinator.com/item?id=38968619"
-      }
-    }
-  },
-  {
     "id": "a16z-com-remember-qr-codes-theyre-more-powerful-than-you-think",
     "title": "Remember QR Codes? They’re More Powerful Than You Think | Andreessen Horowitz",
     "excerpt": "China’s mobile payment ecosystem, the largest in the world, is built upon QR codes. But that technology extends far beyond shopping to ease friction throughout daily life. On a recent trip to China, I personally interacted with QR codes 42 times in a single day—to ride the train, to book a workout, to charge my...",
@@ -9520,14 +9674,14 @@
     "publishedAt": "2026-12-08T16:36:12Z",
     "category": "Original Thinking",
     "readingMinutes": 5,
-    "likes": 373,
+    "likes": 374,
     "comments": 131,
-    "engagementScore": 635,
+    "engagementScore": 636,
     "coverImage": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
     "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
     "platforms": {
       "hn": {
-        "points": 373,
+        "points": 374,
         "comments": 131,
         "itemUrl": "https://news.ycombinator.com/item?id=50810573"
       }
@@ -10312,6 +10466,28 @@
     }
   },
   {
+    "id": "slatestarcodex-com-2019-09-11-lots-of-people-going-around-with-mild-hallucinations-all-the-time",
+    "title": "Some people who take psychedelics continue hallucinating indefinitely",
+    "excerpt": "",
+    "author": "pelt",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2019/09/11/lots-of-people-going-around-with-mild-hallucinations-all-the-time",
+    "publishedAt": "2019-10-23T23:09:35Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 231,
+    "comments": 180,
+    "engagementScore": 591,
+    "platforms": {
+      "hn": {
+        "points": 231,
+        "comments": 180,
+        "itemUrl": "https://news.ycombinator.com/item?id=21340030"
+      }
+    }
+  },
+  {
     "id": "slatestarcodex-com",
     "title": "SlateStarCodex Is Back Up",
     "excerpt": "",
@@ -10572,6 +10748,28 @@
     }
   },
   {
+    "id": "slatestarcodex-com-2020-04-14-a-failure-but-not-of-prediction",
+    "title": "A Failure, but Not of Prediction",
+    "excerpt": "",
+    "author": "barry-cotter",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2020/04/14/a-failure-but-not-of-prediction",
+    "publishedAt": "2020-04-15T08:37:47Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 223,
+    "comments": 177,
+    "engagementScore": 577,
+    "platforms": {
+      "hn": {
+        "points": 223,
+        "comments": 177,
+        "itemUrl": "https://news.ycombinator.com/item?id=22875701"
+      }
+    }
+  },
+  {
     "id": "sive-rs-su",
     "title": "Short URLs: why and how | Derek Sivers",
     "excerpt": "Derek Sivers official site. Thoughts on philosophy, culture, self-improvement. Author of Useful Not True, How to Live, Hell Yeah or No, Anything You Want.",
@@ -10706,28 +10904,6 @@
         "points": 279,
         "comments": 148,
         "itemUrl": "https://news.ycombinator.com/item?id=31789809"
-      }
-    }
-  },
-  {
-    "id": "slatestarcodex-com-2018-10-30-sort-by-controversial",
-    "title": "Sort by controversial a.k.a. Shiri’s scissor (2018)",
-    "excerpt": "",
-    "author": "appwiz",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2018/10/30/sort-by-controversial",
-    "publishedAt": "2021-02-15T21:12:03Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 279,
-    "comments": 147,
-    "engagementScore": 573,
-    "platforms": {
-      "hn": {
-        "points": 279,
-        "comments": 147,
-        "itemUrl": "https://news.ycombinator.com/item?id=21190508"
       }
     }
   },
@@ -10872,6 +11048,28 @@
         "points": 339,
         "comments": 114,
         "itemUrl": "https://news.ycombinator.com/item?id=33692661"
+      }
+    }
+  },
+  {
+    "id": "slatestarcodex-com-2018-07-10-melatonin-much-more-than-you-wanted-to-know",
+    "title": "Melatonin: Much More Than You Wanted to Know (2018)",
+    "excerpt": "",
+    "author": "deegles",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2018/07/10/melatonin-much-more-than-you-wanted-to-know",
+    "publishedAt": "2021-09-04T15:41:38Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 274,
+    "comments": 146,
+    "engagementScore": 566,
+    "platforms": {
+      "hn": {
+        "points": 274,
+        "comments": 146,
+        "itemUrl": "https://news.ycombinator.com/item?id=28416035"
       }
     }
   },
@@ -12240,6 +12438,28 @@
     }
   },
   {
+    "id": "slatestarcodex-com-2015-11-03-what-developmental-milestones-are-you-missing",
+    "title": "What Developmental Milestones Are You Missing?",
+    "excerpt": "",
+    "author": "ggreer",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2015/11/03/what-developmental-milestones-are-you-missing",
+    "publishedAt": "2015-11-04T05:13:30Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 189,
+    "comments": 147,
+    "engagementScore": 483,
+    "platforms": {
+      "hn": {
+        "points": 189,
+        "comments": 147,
+        "itemUrl": "https://news.ycombinator.com/item?id=10504733"
+      }
+    }
+  },
+  {
     "id": "lesswrong-com-posts-jzzenevalzllec3zn-predictive-coding-has-been-unified-with-backpropagation",
     "title": "Predictive coding has been unified with backpropagation",
     "excerpt": "",
@@ -12258,6 +12478,28 @@
         "points": 311,
         "comments": 85,
         "itemUrl": "https://news.ycombinator.com/item?id=26697892"
+      }
+    }
+  },
+  {
+    "id": "slatestarcodex-com-2018-10-30-sort-by-controversial",
+    "title": "Scissor Statements: Sort by Controversial",
+    "excerpt": "",
+    "author": "paulsutter",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2018/10/30/sort-by-controversial",
+    "publishedAt": "2019-10-08T10:08:37Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 217,
+    "comments": 132,
+    "engagementScore": 481,
+    "platforms": {
+      "hn": {
+        "points": 217,
+        "comments": 132,
+        "itemUrl": "https://news.ycombinator.com/item?id=21190508"
       }
     }
   },
@@ -12326,6 +12568,28 @@
         "points": 224,
         "comments": 128,
         "itemUrl": "https://news.ycombinator.com/item?id=20818537"
+      }
+    }
+  },
+  {
+    "id": "slatestarcodex-com-2019-04-15-increasingly-competitive-college-admissions-much-more-than-you-wanted-to-know",
+    "title": "Increasingly Competitive College Admissions: Much More Than You Wanted to Know",
+    "excerpt": "",
+    "author": "ve55",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2019/04/15/increasingly-competitive-college-admissions-much-more-than-you-wanted-to-know",
+    "publishedAt": "2019-04-16T05:27:35Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 151,
+    "comments": 164,
+    "engagementScore": 479,
+    "platforms": {
+      "hn": {
+        "points": 151,
+        "comments": 164,
+        "itemUrl": "https://news.ycombinator.com/item?id=19671338"
       }
     }
   },
@@ -14732,6 +14996,28 @@
     }
   },
   {
+    "id": "slatestarcodex-com-2017-05-11-silicon-valley-a-reality-check",
+    "title": "Silicon Valley: A Reality Check",
+    "excerpt": "",
+    "author": "gbear605",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2017/05/11/silicon-valley-a-reality-check",
+    "publishedAt": "2017-05-12T02:34:01Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 249,
+    "comments": 68,
+    "engagementScore": 385,
+    "platforms": {
+      "hn": {
+        "points": 249,
+        "comments": 68,
+        "itemUrl": "https://news.ycombinator.com/item?id=14321013"
+      }
+    }
+  },
+  {
     "id": "sive-rs-now2",
     "title": "How and why to make a /now page on your site | Derek Sivers",
     "excerpt": "Derek Sivers official site. Thoughts on philosophy, culture, self-improvement. Author of Useful Not True, How to Live, Hell Yeah or No, Anything You Want.",
@@ -16056,28 +16342,6 @@
     }
   },
   {
-    "id": "slatestarcodex-com-2014-07-30-meditations-on-moloch",
-    "title": "Meditations on Moloch (2014)",
-    "excerpt": "",
-    "author": "dhh2106",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2014/07/30/meditations-on-moloch",
-    "publishedAt": "2019-04-26T11:52:30Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 226,
-    "comments": 54,
-    "engagementScore": 334,
-    "platforms": {
-      "hn": {
-        "points": 226,
-        "comments": 54,
-        "itemUrl": "https://news.ycombinator.com/item?id=19756487"
-      }
-    }
-  },
-  {
     "id": "longreads-com-2018-10-10-to-heil-or-not-to-heil-when-traveling-in-the-third-reich",
     "title": "To Heil, or Not To Heil, When Traveling in the Third Reich - Longreads",
     "excerpt": "One of the first decisions any tourist had to make when crossing the German border in the mid-1930s was whether or not to “Heil Hitler.”",
@@ -16286,28 +16550,6 @@
         "points": 158,
         "comments": 85,
         "itemUrl": "https://news.ycombinator.com/item?id=9485871"
-      }
-    }
-  },
-  {
-    "id": "slatestarcodex-com-2014-04-28-the-control-group-is-out-of-control",
-    "title": "The Control Group Is Out of Control",
-    "excerpt": "",
-    "author": "nbouscal",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2014/04/28/the-control-group-is-out-of-control",
-    "publishedAt": "2014-04-29T12:52:28Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 179,
-    "comments": 74,
-    "engagementScore": 327,
-    "platforms": {
-      "hn": {
-        "points": 179,
-        "comments": 74,
-        "itemUrl": "https://news.ycombinator.com/item?id=7666575"
       }
     }
   },
@@ -16656,28 +16898,6 @@
         "points": 159,
         "comments": 77,
         "itemUrl": "https://news.ycombinator.com/item?id=40079647"
-      }
-    }
-  },
-  {
-    "id": "slatestarcodex-com-2017-10-23-kolmogorov-complicity-and-the-parable-of-lightning",
-    "title": "Kolmogorov Complicity and the Parable of Lightning (2017)",
-    "excerpt": "",
-    "author": "phab",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2017/10/23/kolmogorov-complicity-and-the-parable-of-lightning",
-    "publishedAt": "2021-12-18T17:30:27Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 114,
-    "comments": 99,
-    "engagementScore": 312,
-    "platforms": {
-      "hn": {
-        "points": 114,
-        "comments": 99,
-        "itemUrl": "https://news.ycombinator.com/item?id=29606411"
       }
     }
   },
@@ -17372,28 +17592,6 @@
     }
   },
   {
-    "id": "slatestarcodex-com-2018-10-01-steelmanning-the-nimbys",
-    "title": "Steelmanning the NIMBYs",
-    "excerpt": "",
-    "author": "l33tbro",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2018/10/01/steelmanning-the-nimbys",
-    "publishedAt": "2018-10-02T11:19:38Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 60,
-    "comments": 115,
-    "engagementScore": 290,
-    "platforms": {
-      "hn": {
-        "points": 60,
-        "comments": 115,
-        "itemUrl": "https://news.ycombinator.com/item?id=18120479"
-      }
-    }
-  },
-  {
     "id": "kk-org-thetechnium-archives-2011-06-the-clock-in-th-php",
     "title": "The Clock in the Mountain",
     "excerpt": "A work crane at the Clock site in western Texas. There is a Clock ringing deep inside a mountain. It is a huge Clock, hundreds of feet tall, designed to tick for 10,000 years. Every once in a while the … Continue reading →",
@@ -17418,30 +17616,6 @@
     }
   },
   {
-    "id": "longreads-com-2026-11-03-murder-friendship-doubt",
-    "title": "Have I Befriended a Murderer? - Longreads",
-    "excerpt": "For five years, I’ve investigated a man convicted of bludgeoning his wife to death. Somewhere along the way, the line between journalism and friendship blurred.",
-    "author": "gmays",
-    "sourceSlug": "longreads-com",
-    "sourceName": "Longreads",
-    "url": "https://longreads.com/2026/11/03/murder-friendship-doubt",
-    "publishedAt": "2026-11-04T18:40:54Z",
-    "category": "Creativity",
-    "readingMinutes": 5,
-    "likes": 135,
-    "comments": 76,
-    "engagementScore": 287,
-    "coverImage": "https://i0.wp.com/longreads.com/wp-content/uploads/2026/10/Red-Tinted-Image-Edit.png?fit=2400%2C1400&ssl=1",
-    "thumbnailUrl": "https://i0.wp.com/longreads.com/wp-content/uploads/2026/10/Red-Tinted-Image-Edit.png?fit=2400%2C1400&ssl=1",
-    "platforms": {
-      "hn": {
-        "points": 135,
-        "comments": 76,
-        "itemUrl": "https://news.ycombinator.com/item?id=50369754"
-      }
-    }
-  },
-  {
     "id": "kk-org-ct2-heinleins-fan-mail-solution",
     "title": "Heinlein's Fan Mail Solution",
     "excerpt": "I found this letter in a folder of old correspondence from my days when I was editing at the Whole Earth Catalog. It is from the science fiction master Robert Heinlein. Heinlein engineered his own nerdy solution to a problem … Continue reading →",
@@ -17462,6 +17636,30 @@
         "points": 206,
         "comments": 40,
         "itemUrl": "https://news.ycombinator.com/item?id=39733257"
+      }
+    }
+  },
+  {
+    "id": "longreads-com-2026-11-03-murder-friendship-doubt",
+    "title": "Have I Befriended a Murderer? - Longreads",
+    "excerpt": "For five years, I’ve investigated a man convicted of bludgeoning his wife to death. Somewhere along the way, the line between journalism and friendship blurred.",
+    "author": "gmays",
+    "sourceSlug": "longreads-com",
+    "sourceName": "Longreads",
+    "url": "https://longreads.com/2026/11/03/murder-friendship-doubt",
+    "publishedAt": "2026-11-04T18:40:54Z",
+    "category": "Creativity",
+    "readingMinutes": 5,
+    "likes": 135,
+    "comments": 75,
+    "engagementScore": 285,
+    "coverImage": "https://i0.wp.com/longreads.com/wp-content/uploads/2026/10/Red-Tinted-Image-Edit.png?fit=2400%2C1400&ssl=1",
+    "thumbnailUrl": "https://i0.wp.com/longreads.com/wp-content/uploads/2026/10/Red-Tinted-Image-Edit.png?fit=2400%2C1400&ssl=1",
+    "platforms": {
+      "hn": {
+        "points": 135,
+        "comments": 75,
+        "itemUrl": "https://news.ycombinator.com/item?id=50369754"
       }
     }
   },
@@ -18170,6 +18368,28 @@
     }
   },
   {
+    "id": "slatestarcodex-com-2019-11-12-book-review-the-body-keeps-the-score",
+    "title": "Book Review: The Body Keeps the Score",
+    "excerpt": "",
+    "author": "rayalez",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2019/11/12/book-review-the-body-keeps-the-score",
+    "publishedAt": "2019-11-13T10:17:58Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 130,
+    "comments": 68,
+    "engagementScore": 266,
+    "platforms": {
+      "hn": {
+        "points": 130,
+        "comments": 68,
+        "itemUrl": "https://news.ycombinator.com/item?id=21522600"
+      }
+    }
+  },
+  {
     "id": "marginalrevolution-com-marginalrevolution-2014-07-a-comparison-of-programming-languages-in-economics-html",
     "title": "A comparison of programming languages in economics - Marginal REVOLUTION",
     "excerpt": "There is a new NBER working paper with that title, by S. Borağan Aruoba and Jesus Fernandez-Villaverde. Here is the abstract: We solve the stochastic neoclassical growth model, the workhorse of modern macroeconomics, using C++11, Fortran 2008, Java, Julia, Python, Matlab, Mathematica, and R. We implement the same algo…",
@@ -18612,6 +18832,28 @@
     }
   },
   {
+    "id": "slatestarcodex-com-2013-06-22-social-psychology-is-a-flamethrower",
+    "title": "Social Psychology Is A Flamethrower",
+    "excerpt": "",
+    "author": "gwern",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2013/06/22/social-psychology-is-a-flamethrower",
+    "publishedAt": "2014-06-22T16:03:14Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 147,
+    "comments": 54,
+    "engagementScore": 255,
+    "platforms": {
+      "hn": {
+        "points": 147,
+        "comments": 54,
+        "itemUrl": "https://news.ycombinator.com/item?id=7928206"
+      }
+    }
+  },
+  {
     "id": "kk-org-cooltools-bug-a-salt",
     "title": "Bug-a-salt – Cool Tools",
     "excerpt": "",
@@ -18770,28 +19012,6 @@
         "points": 171,
         "comments": 39,
         "itemUrl": "https://news.ycombinator.com/item?id=20490094"
-      }
-    }
-  },
-  {
-    "id": "slatestarcodex-com-2015-06-06-against-tulip-subsidies",
-    "title": "Against Tulip Subsidies",
-    "excerpt": "",
-    "author": "evanpw",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2015/06/06/against-tulip-subsidies",
-    "publishedAt": "2015-06-06T13:54:41Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 83,
-    "comments": 83,
-    "engagementScore": 249,
-    "platforms": {
-      "hn": {
-        "points": 83,
-        "comments": 83,
-        "itemUrl": "https://news.ycombinator.com/item?id=9670802"
       }
     }
   },
@@ -19394,28 +19614,6 @@
     }
   },
   {
-    "id": "slatestarcodex-com-2018-05-23-can-things-be-both-popular-and-silenced",
-    "title": "Can Things Be Both Popular and Silenced?",
-    "excerpt": "",
-    "author": "raleighm",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2018/05/23/can-things-be-both-popular-and-silenced",
-    "publishedAt": "2018-05-23T07:15:28Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 94,
-    "comments": 69,
-    "engagementScore": 232,
-    "platforms": {
-      "hn": {
-        "points": 94,
-        "comments": 69,
-        "itemUrl": "https://news.ycombinator.com/item?id=17131952"
-      }
-    }
-  },
-  {
     "id": "slatestarcodex-com-2020-01-06-a-very-unlikely-chess-game",
     "title": "Training GPT-2 to Play Chess",
     "excerpt": "",
@@ -19804,6 +20002,28 @@
         "points": 64,
         "comments": 79,
         "itemUrl": "https://news.ycombinator.com/item?id=8609153"
+      }
+    }
+  },
+  {
+    "id": "slatestarcodex-com-2018-01-24-conflict-vs-mistake",
+    "title": "Conflict vs. Mistake",
+    "excerpt": "",
+    "author": "smackay",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2018/01/24/conflict-vs-mistake",
+    "publishedAt": "2018-01-25T08:17:41Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 145,
+    "comments": 38,
+    "engagementScore": 221,
+    "platforms": {
+      "hn": {
+        "points": 145,
+        "comments": 38,
+        "itemUrl": "https://news.ycombinator.com/item?id=16229539"
       }
     }
   },
@@ -20754,28 +20974,6 @@
     }
   },
   {
-    "id": "slatestarcodex-com-2014-11-12-how-to-use-23andme-irresponsibly",
-    "title": "How To Use 23andMe Irresponsibly (2014)",
-    "excerpt": "",
-    "author": "danielfoster",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2014/11/12/how-to-use-23andme-irresponsibly",
-    "publishedAt": "2017-05-06T19:33:22Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 119,
-    "comments": 40,
-    "engagementScore": 199,
-    "platforms": {
-      "hn": {
-        "points": 119,
-        "comments": 40,
-        "itemUrl": "https://news.ycombinator.com/item?id=14281845"
-      }
-    }
-  },
-  {
     "id": "cdixon-org-2013-08-04-the-idea-maze",
     "title": "The idea maze",
     "excerpt": "programming, philosophy, history, internet, startups",
@@ -20818,28 +21016,6 @@
         "points": 119,
         "comments": 40,
         "itemUrl": "https://news.ycombinator.com/item?id=14103971"
-      }
-    }
-  },
-  {
-    "id": "slatestarcodex-com-2016-04-28-why-were-early-psychedelicists-so-weird",
-    "title": "Why Were Early Psychedelicists so Weird?",
-    "excerpt": "",
-    "author": "anythingnonidin",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2016/04/28/why-were-early-psychedelicists-so-weird",
-    "publishedAt": "2018-02-15T18:41:33Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 103,
-    "comments": 47,
-    "engagementScore": 197,
-    "platforms": {
-      "hn": {
-        "points": 103,
-        "comments": 47,
-        "itemUrl": "https://news.ycombinator.com/item?id=16386406"
       }
     }
   },
@@ -21374,6 +21550,28 @@
     }
   },
   {
+    "id": "slatestarcodex-com-2020-03-17-book-review-hoover",
+    "title": "Book Review: Hoover",
+    "excerpt": "",
+    "author": "tlb",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2020/03/17/book-review-hoover",
+    "publishedAt": "2020-03-20T01:55:06Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 142,
+    "comments": 23,
+    "engagementScore": 188,
+    "platforms": {
+      "hn": {
+        "points": 142,
+        "comments": 23,
+        "itemUrl": "https://news.ycombinator.com/item?id=22633789"
+      }
+    }
+  },
+  {
     "id": "honest-broker-com-p-panic-among-the-streamers",
     "title": "Panic Among the Streamers",
     "excerpt": "",
@@ -21468,6 +21666,28 @@
     }
   },
   {
+    "id": "slatestarcodex-com-2019-11-26-mental-mountains",
+    "title": "Mental Mountains",
+    "excerpt": "",
+    "author": "5107h",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2019/11/26/mental-mountains",
+    "publishedAt": "2019-11-28T23:26:03Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 143,
+    "comments": 22,
+    "engagementScore": 187,
+    "platforms": {
+      "hn": {
+        "points": 143,
+        "comments": 22,
+        "itemUrl": "https://news.ycombinator.com/item?id=21660839"
+      }
+    }
+  },
+  {
     "id": "themarginalian-org-2017-03-09-atom-and-archetype-pauli-jung",
     "title": "Carl Jung and Wolfgang Pauli bridged mind and matter (2017)",
     "excerpt": "Two of humanity’s greatest minds explore the parallels between spacetime and psyche, the atomic nucleus and the self.",
@@ -21510,6 +21730,28 @@
         "points": 139,
         "comments": 24,
         "itemUrl": "https://news.ycombinator.com/item?id=5211625"
+      }
+    }
+  },
+  {
+    "id": "slatestarcodex-com-2017-06-21-against-murderism",
+    "title": "Against Murderism",
+    "excerpt": "",
+    "author": "douche",
+    "sourceSlug": "slatestarcodex-com",
+    "sourceName": "Slate Star Codex",
+    "url": "https://slatestarcodex.com/2017/06/21/against-murderism",
+    "publishedAt": "2017-06-22T17:33:43Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 122,
+    "comments": 32,
+    "engagementScore": 186,
+    "platforms": {
+      "hn": {
+        "points": 122,
+        "comments": 32,
+        "itemUrl": "https://news.ycombinator.com/item?id=14613871"
       }
     }
   },
@@ -21744,28 +21986,6 @@
     }
   },
   {
-    "id": "slatestarcodex-com-2018-05-23-should-psychiatry-test-for-lead-more",
-    "title": "Should Psychiatry Test for Lead More?",
-    "excerpt": "",
-    "author": "smackay",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2018/05/23/should-psychiatry-test-for-lead-more",
-    "publishedAt": "2018-05-24T07:06:29Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 77,
-    "comments": 51,
-    "engagementScore": 179,
-    "platforms": {
-      "hn": {
-        "points": 77,
-        "comments": 51,
-        "itemUrl": "https://news.ycombinator.com/item?id=17141692"
-      }
-    }
-  },
-  {
     "id": "fs-blog-models-charged-situations",
     "title": "Using Models to Stay Calm in Charged Situations",
     "excerpt": "When polarizing topics are discussed in meetings, passions can run high and cloud our judgment. Learn how mental models can help you see clearly from this real-life scenario.",
@@ -21922,30 +22142,6 @@
         "points": 58,
         "comments": 59,
         "itemUrl": "https://news.ycombinator.com/item?id=48686167"
-      }
-    }
-  },
-  {
-    "id": "slatestarcodex-com-2019-05-22-the-apa-meeting-a-photo-essay",
-    "title": "The APA Meeting: A Photo-Essay",
-    "excerpt": "The first thing you notice at the American Psychiatric Association meeting is its size. By conservative estimates, a quarter of the psychiatrists in the United States are packed into a single giant…",
-    "author": "alexatkeplar",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2019/05/22/the-apa-meeting-a-photo-essay",
-    "publishedAt": "2019-05-23T21:07:58Z",
-    "category": "Original Thinking",
-    "readingMinutes": 5,
-    "likes": 109,
-    "comments": 33,
-    "engagementScore": 175,
-    "coverImage": "https://slatestarcodex.com/wp-content/themes/two_column_pujugama/images/codex_spotlight.png",
-    "thumbnailUrl": "https://slatestarcodex.com/wp-content/themes/two_column_pujugama/images/codex_spotlight.png",
-    "platforms": {
-      "hn": {
-        "points": 109,
-        "comments": 33,
-        "itemUrl": "https://news.ycombinator.com/item?id=19995967"
       }
     }
   },
@@ -22128,28 +22324,6 @@
         "points": 144,
         "comments": 14,
         "itemUrl": "https://news.ycombinator.com/item?id=11093434"
-      }
-    }
-  },
-  {
-    "id": "slatestarcodex-com-2014-11-21-the-categories-were-made-for-man-not-man-for-the-categories",
-    "title": "The Categories Were Made for Man, Not Man for the Categories (2014)",
-    "excerpt": "",
-    "author": "gmays",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2014/11/21/the-categories-were-made-for-man-not-man-for-the-categories",
-    "publishedAt": "2018-04-23T01:43:42Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 80,
-    "comments": 46,
-    "engagementScore": 172,
-    "platforms": {
-      "hn": {
-        "points": 80,
-        "comments": 46,
-        "itemUrl": "https://news.ycombinator.com/item?id=16899905"
       }
     }
   },
@@ -22494,28 +22668,6 @@
         "points": 99,
         "comments": 33,
         "itemUrl": "https://news.ycombinator.com/item?id=39623065"
-      }
-    }
-  },
-  {
-    "id": "slatestarcodex-com-2018-09-13-the-omnigenic-model-as-metaphor-for-life",
-    "title": "The Omnigenic Model as Metaphor for Life",
-    "excerpt": "",
-    "author": "infruset",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2018/09/13/the-omnigenic-model-as-metaphor-for-life",
-    "publishedAt": "2018-09-14T13:25:03Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 94,
-    "comments": 35,
-    "engagementScore": 164,
-    "platforms": {
-      "hn": {
-        "points": 94,
-        "comments": 35,
-        "itemUrl": "https://news.ycombinator.com/item?id=17986999"
       }
     }
   },
@@ -22912,28 +23064,6 @@
         "points": 57,
         "comments": 48,
         "itemUrl": "https://news.ycombinator.com/item?id=41111084"
-      }
-    }
-  },
-  {
-    "id": "slatestarcodex-com-2019-05-09-is-there-a-case-for-skepticism-of-psychedelic-therapy",
-    "title": "Is There a Case for Skepticism of Psychedelic Therapy?",
-    "excerpt": "",
-    "author": "abhi3",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2019/05/09/is-there-a-case-for-skepticism-of-psychedelic-therapy",
-    "publishedAt": "2019-09-04T20:55:36Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 55,
-    "comments": 49,
-    "engagementScore": 153,
-    "platforms": {
-      "hn": {
-        "points": 55,
-        "comments": 49,
-        "itemUrl": "https://news.ycombinator.com/item?id=20881319"
       }
     }
   },
@@ -23538,28 +23668,6 @@
     }
   },
   {
-    "id": "slatestarcodex-com-2018-10-15-the-chamber-of-guf",
-    "title": "The Chamber of Guf",
-    "excerpt": "",
-    "author": "crunchiebones",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2018/10/15/the-chamber-of-guf",
-    "publishedAt": "2018-10-19T20:12:32Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 100,
-    "comments": 19,
-    "engagementScore": 138,
-    "platforms": {
-      "hn": {
-        "points": 100,
-        "comments": 19,
-        "itemUrl": "https://news.ycombinator.com/item?id=18259656"
-      }
-    }
-  },
-  {
     "id": "sive-rs-confab",
     "title": "Your explanations are not true | Derek Sivers",
     "excerpt": "Derek Sivers official site. Thoughts on philosophy, culture, self-improvement. Author of Useful Not True, How to Live, Hell Yeah or No, Anything You Want.",
@@ -23724,28 +23832,6 @@
     }
   },
   {
-    "id": "slatestarcodex-com-2019-08-27-book-review-reframing-superintelligence",
-    "title": "Book Review: Reframing Superintelligence",
-    "excerpt": "",
-    "author": "nikbackm",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2019/08/27/book-review-reframing-superintelligence",
-    "publishedAt": "2019-08-28T12:47:35Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 52,
-    "comments": 42,
-    "engagementScore": 136,
-    "platforms": {
-      "hn": {
-        "points": 52,
-        "comments": 42,
-        "itemUrl": "https://news.ycombinator.com/item?id=20819215"
-      }
-    }
-  },
-  {
     "id": "freyaindia-co-uk-p-you-dont-need-to-document-everything",
     "title": "You don't need to document everything",
     "excerpt": "",
@@ -23808,28 +23894,6 @@
         "points": 72,
         "comments": 32,
         "itemUrl": "https://news.ycombinator.com/item?id=2135504"
-      }
-    }
-  },
-  {
-    "id": "slatestarcodex-com-2017-05-11-silicon-valley-a-reality-check",
-    "title": "Silicon Valley: A Reality Check (2017)",
-    "excerpt": "",
-    "author": "ctoth",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2017/05/11/silicon-valley-a-reality-check",
-    "publishedAt": "2019-02-28T19:02:05Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 79,
-    "comments": 28,
-    "engagementScore": 135,
-    "platforms": {
-      "hn": {
-        "points": 79,
-        "comments": 28,
-        "itemUrl": "https://news.ycombinator.com/item?id=19274053"
       }
     }
   },
@@ -25016,50 +25080,6 @@
     }
   },
   {
-    "id": "slatestarcodex-com-2014-08-14-beware-isolated-demands-for-rigor",
-    "title": "Beware Isolated Demands For Rigor",
-    "excerpt": "",
-    "author": "spindritf",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2014/08/14/beware-isolated-demands-for-rigor",
-    "publishedAt": "2014-08-14T14:50:56Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 52,
-    "comments": 26,
-    "engagementScore": 104,
-    "platforms": {
-      "hn": {
-        "points": 52,
-        "comments": 26,
-        "itemUrl": "https://news.ycombinator.com/item?id=8177755"
-      }
-    }
-  },
-  {
-    "id": "slatestarcodex-com-2017-07-31-book-review-raise-a-genius",
-    "title": "Book Review: Raise a Genius (2017)",
-    "excerpt": "",
-    "author": "saadalem",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2017/07/31/book-review-raise-a-genius",
-    "publishedAt": "2020-06-20T13:35:56Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 52,
-    "comments": 26,
-    "engagementScore": 104,
-    "platforms": {
-      "hn": {
-        "points": 52,
-        "comments": 26,
-        "itemUrl": "https://news.ycombinator.com/item?id=23583850"
-      }
-    }
-  },
-  {
     "id": "sive-rs-4d",
     "title": "Geography is four-dimensional | Derek Sivers",
     "excerpt": "Derek Sivers official site. Thoughts on philosophy, culture, self-improvement. Author of Useful Not True, How to Live, Hell Yeah or No, Anything You Want.",
@@ -25126,28 +25146,6 @@
         "points": 63,
         "comments": 19,
         "itemUrl": "https://news.ycombinator.com/item?id=6547606"
-      }
-    }
-  },
-  {
-    "id": "slatestarcodex-com-2015-06-29-reflections-from-the-halfway-point",
-    "title": "Reflections from the Halfway Point: Lessons from a psychiatry residency",
-    "excerpt": "",
-    "author": "Hooke",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2015/06/29/reflections-from-the-halfway-point",
-    "publishedAt": "2015-06-30T20:33:40Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 74,
-    "comments": 13,
-    "engagementScore": 100,
-    "platforms": {
-      "hn": {
-        "points": 74,
-        "comments": 13,
-        "itemUrl": "https://news.ycombinator.com/item?id=9808255"
       }
     }
   },
@@ -25378,28 +25376,6 @@
         "points": 65,
         "comments": 16,
         "itemUrl": "https://news.ycombinator.com/item?id=34012796"
-      }
-    }
-  },
-  {
-    "id": "slatestarcodex-com-2018-05-16-basic-income-not-basic-jobs-against-hijacking-utopia",
-    "title": "Basic Income, Not Basic Jobs: Against Hijacking Utopia",
-    "excerpt": "",
-    "author": "lainon",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2018/05/16/basic-income-not-basic-jobs-against-hijacking-utopia",
-    "publishedAt": "2018-05-17T06:15:57Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 50,
-    "comments": 23,
-    "engagementScore": 96,
-    "platforms": {
-      "hn": {
-        "points": 50,
-        "comments": 23,
-        "itemUrl": "https://news.ycombinator.com/item?id=17089175"
       }
     }
   },
@@ -25962,28 +25938,6 @@
     }
   },
   {
-    "id": "slatestarcodex-com-2020-03-23-face-masks-much-more-than-you-wanted-to-know",
-    "title": "Face Masks: Much More Than You Wanted to Know",
-    "excerpt": "",
-    "author": "monort",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2020/03/23/face-masks-much-more-than-you-wanted-to-know",
-    "publishedAt": "2020-03-24T09:17:59Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 57,
-    "comments": 13,
-    "engagementScore": 83,
-    "platforms": {
-      "hn": {
-        "points": 57,
-        "comments": 13,
-        "itemUrl": "https://news.ycombinator.com/item?id=22673242"
-      }
-    }
-  },
-  {
     "id": "experimental-history-com-p-how-to-be-less-awkward",
     "title": "How to Be Less Awkward",
     "excerpt": "a three-part treatment for a near-universal affliction",
@@ -26148,28 +26102,6 @@
         "points": 51,
         "comments": 15,
         "itemUrl": "https://news.ycombinator.com/item?id=29239763"
-      }
-    }
-  },
-  {
-    "id": "slatestarcodex-com-2016-03-01-2016-nootropics-survey-results",
-    "title": "Slate star codex 2016 nootropic survey results",
-    "excerpt": "",
-    "author": "eruditely",
-    "sourceSlug": "slatestarcodex-com",
-    "sourceName": "Slate Star Codex",
-    "url": "https://slatestarcodex.com/2016/03/01/2016-nootropics-survey-results",
-    "publishedAt": "2016-03-14T03:47:04Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 64,
-    "comments": 8,
-    "engagementScore": 80,
-    "platforms": {
-      "hn": {
-        "points": 64,
-        "comments": 8,
-        "itemUrl": "https://news.ycombinator.com/item?id=11280932"
       }
     }
   },

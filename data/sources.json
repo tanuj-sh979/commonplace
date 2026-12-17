@@ -110,17 +110,6 @@
     "count": 48
   },
   {
-    "slug": "slatestarcodex-com",
-    "name": "Slate Star Codex",
-    "author": "Slate Star Codex",
-    "platform": "rss",
-    "baseUrl": "https://slatestarcodex.com",
-    "subscribeUrl": "https://slatestarcodex.com",
-    "category": "Original Thinking",
-    "host": "slatestarcodex.com",
-    "count": 47
-  },
-  {
     "slug": "edge-org",
     "name": "Edge",
     "author": "Edge",
@@ -173,6 +162,17 @@
     "subscribeUrl": "https://sive.rs",
     "category": "Agency",
     "host": "sive.rs",
+    "count": 44
+  },
+  {
+    "slug": "slatestarcodex-com",
+    "name": "Slate Star Codex",
+    "author": "Slate Star Codex",
+    "platform": "rss",
+    "baseUrl": "https://slatestarcodex.com",
+    "subscribeUrl": "https://slatestarcodex.com",
+    "category": "Original Thinking",
+    "host": "slatestarcodex.com",
     "count": 44
   },
   {
