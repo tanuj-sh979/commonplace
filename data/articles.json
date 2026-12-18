@@ -4944,30 +4944,6 @@
     }
   },
   {
-    "id": "lesswrong-com-posts-drj97tmuiwf3e9xya-anthropic-is-not-living-up-to-its-ideals",
-    "title": "Anthropic is not living up to its ideals — LessWrong",
-    "excerpt": "I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…",
-    "author": "eatitraw",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-    "publishedAt": "2026-12-05T20:43:01Z",
-    "category": "Learning",
-    "readingMinutes": 5,
-    "likes": 411,
-    "comments": 294,
-    "engagementScore": 999,
-    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
-    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
-    "platforms": {
-      "hn": {
-        "points": 411,
-        "comments": 294,
-        "itemUrl": "https://news.ycombinator.com/item?id=50777628"
-      }
-    }
-  },
-  {
     "id": "paulgraham-com-growth-html",
     "title": "Startup = Growth",
     "excerpt": "",
@@ -5008,6 +4984,30 @@
         "points": 589,
         "comments": 204,
         "itemUrl": "https://news.ycombinator.com/item?id=20669171"
+      }
+    }
+  },
+  {
+    "id": "lesswrong-com-posts-drj97tmuiwf3e9xya-anthropic-is-not-living-up-to-its-ideals",
+    "title": "Anthropic is not living up to its ideals — LessWrong",
+    "excerpt": "I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…",
+    "author": "eatitraw",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "publishedAt": "2026-12-05T20:43:01Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 411,
+    "comments": 293,
+    "engagementScore": 997,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+    "platforms": {
+      "hn": {
+        "points": 411,
+        "comments": 293,
+        "itemUrl": "https://news.ycombinator.com/item?id=50777628"
       }
     }
   },
@@ -9220,6 +9220,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-jgprrqnrhqendmtcy-i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+    "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus — LessWrong",
+    "excerpt": "I failed. • The bounty I really earnestly wanted to win. (source) …",
+    "author": "eatitraw",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+    "publishedAt": "2026-12-07T03:19:31Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 246,
+    "comments": 209,
+    "engagementScore": 664,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/us8svn52bvebflcsfy5f",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/us8svn52bvebflcsfy5f",
+    "platforms": {
+      "hn": {
+        "points": 246,
+        "comments": 209,
+        "itemUrl": "https://news.ycombinator.com/item?id=50790598"
+      }
+    }
+  },
+  {
     "id": "henrikkarlsson-xyz-p-writing-to-think",
     "title": "How to think in writing",
     "excerpt": "The thought behind the thought",
@@ -9288,30 +9312,6 @@
         "points": 528,
         "comments": 68,
         "itemUrl": "https://news.ycombinator.com/item?id=4991016"
-      }
-    }
-  },
-  {
-    "id": "lesswrong-com-posts-jgprrqnrhqendmtcy-i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-    "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus — LessWrong",
-    "excerpt": "I failed. • The bounty I really earnestly wanted to win. (source) …",
-    "author": "eatitraw",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-    "publishedAt": "2026-12-07T03:19:31Z",
-    "category": "Learning",
-    "readingMinutes": 5,
-    "likes": 245,
-    "comments": 209,
-    "engagementScore": 663,
-    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/us8svn52bvebflcsfy5f",
-    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/us8svn52bvebflcsfy5f",
-    "platforms": {
-      "hn": {
-        "points": 245,
-        "comments": 209,
-        "itemUrl": "https://news.ycombinator.com/item?id=50790598"
       }
     }
   },
