@@ -4988,30 +4988,6 @@
     }
   },
   {
-    "id": "lesswrong-com-posts-drj97tmuiwf3e9xya-anthropic-is-not-living-up-to-its-ideals",
-    "title": "Anthropic is not living up to its ideals — LessWrong",
-    "excerpt": "I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…",
-    "author": "eatitraw",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-    "publishedAt": "2026-12-05T20:43:01Z",
-    "category": "Learning",
-    "readingMinutes": 5,
-    "likes": 411,
-    "comments": 293,
-    "engagementScore": 997,
-    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
-    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
-    "platforms": {
-      "hn": {
-        "points": 411,
-        "comments": 293,
-        "itemUrl": "https://news.ycombinator.com/item?id=50777628"
-      }
-    }
-  },
-  {
     "id": "nautil-us-lose-weight-the-slow-and-incredibly-difficult-way-239703",
     "title": "Lose Weight the Slow and Incredibly Difficult Way - Nautilus",
     "excerpt": "Trying to answer a silly question can take you through some serious science.",
@@ -5032,6 +5008,30 @@
         "points": 487,
         "comments": 254,
         "itemUrl": "https://news.ycombinator.com/item?id=32936436"
+      }
+    }
+  },
+  {
+    "id": "lesswrong-com-posts-drj97tmuiwf3e9xya-anthropic-is-not-living-up-to-its-ideals",
+    "title": "Anthropic is not living up to its ideals — LessWrong",
+    "excerpt": "I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…",
+    "author": "eatitraw",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "publishedAt": "2026-12-05T20:43:01Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 411,
+    "comments": 292,
+    "engagementScore": 995,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+    "platforms": {
+      "hn": {
+        "points": 411,
+        "comments": 292,
+        "itemUrl": "https://news.ycombinator.com/item?id=50777628"
       }
     }
   },
