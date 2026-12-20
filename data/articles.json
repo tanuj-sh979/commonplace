@@ -9640,6 +9640,30 @@
     }
   },
   {
+    "id": "experimental-history-com-p-life-has-seven-secrets-but-i-can",
+    "title": "Life has seven secrets but I can only remember one at a time",
+    "excerpt": "OR: putting the me in lobotomy",
+    "author": "rafaelc",
+    "sourceSlug": "experimental-history-com",
+    "sourceName": "Experimental History",
+    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+    "publishedAt": "2026-12-08T16:36:12Z",
+    "category": "Original Thinking",
+    "readingMinutes": 5,
+    "likes": 375,
+    "comments": 131,
+    "engagementScore": 637,
+    "coverImage": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
+    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
+    "platforms": {
+      "hn": {
+        "points": 375,
+        "comments": 131,
+        "itemUrl": "https://news.ycombinator.com/item?id=50810573"
+      }
+    }
+  },
+  {
     "id": "a16z-com-remember-qr-codes-theyre-more-powerful-than-you-think",
     "title": "Remember QR Codes? They’re More Powerful Than You Think | Andreessen Horowitz",
     "excerpt": "China’s mobile payment ecosystem, the largest in the world, is built upon QR codes. But that technology extends far beyond shopping to ease friction throughout daily life. On a recent trip to China, I personally interacted with QR codes 42 times in a single day—to ride the train, to book a workout, to charge my...",
@@ -9660,30 +9684,6 @@
         "points": 245,
         "comments": 196,
         "itemUrl": "https://news.ycombinator.com/item?id=21417026"
-      }
-    }
-  },
-  {
-    "id": "experimental-history-com-p-life-has-seven-secrets-but-i-can",
-    "title": "Life has seven secrets but I can only remember one at a time",
-    "excerpt": "OR: putting the me in lobotomy",
-    "author": "rafaelc",
-    "sourceSlug": "experimental-history-com",
-    "sourceName": "Experimental History",
-    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-    "publishedAt": "2026-12-08T16:36:12Z",
-    "category": "Original Thinking",
-    "readingMinutes": 5,
-    "likes": 374,
-    "comments": 131,
-    "engagementScore": 636,
-    "coverImage": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
-    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
-    "platforms": {
-      "hn": {
-        "points": 374,
-        "comments": 131,
-        "itemUrl": "https://news.ycombinator.com/item?id=50810573"
       }
     }
   },
