@@ -7768,30 +7768,6 @@
     }
   },
   {
-    "id": "henrikkarlsson-xyz-p-good-ideas",
-    "title": "Cultivating a state of mind where new ideas are born (2023)",
-    "excerpt": "Solitary work, creativity and larval ideas",
-    "author": "felixbraun",
-    "sourceSlug": "henrikkarlsson-xyz",
-    "sourceName": "Escaping Flatland",
-    "url": "https://www.henrikkarlsson.xyz/p/good-ideas",
-    "publishedAt": "2026-08-15T20:54:11Z",
-    "category": "Meaning & Living",
-    "readingMinutes": 4,
-    "likes": 516,
-    "comments": 113,
-    "engagementScore": 742,
-    "coverImage": "https://substackcdn.com/image/fetch/$s_!9VgW!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4697c31d-2502-48d2-b6c1-11e5ea97536f_2560x2174.jpeg",
-    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!9VgW!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4697c31d-2502-48d2-b6c1-11e5ea97536f_2560x2174.jpeg",
-    "platforms": {
-      "hn": {
-        "points": 516,
-        "comments": 113,
-        "itemUrl": "https://news.ycombinator.com/item?id=49314235"
-      }
-    }
-  },
-  {
     "id": "astralcodexten-com-p-the-new-ai-consciousness-paper",
     "title": "The New AI Consciousness Paper",
     "excerpt": "",
@@ -7810,6 +7786,30 @@
         "points": 149,
         "comments": 296,
         "itemUrl": "https://news.ycombinator.com/item?id=46005928"
+      }
+    }
+  },
+  {
+    "id": "henrikkarlsson-xyz-p-good-ideas",
+    "title": "Cultivating a state of mind where new ideas are born (2023)",
+    "excerpt": "Solitary work, creativity and larval ideas",
+    "author": "felixbraun",
+    "sourceSlug": "henrikkarlsson-xyz",
+    "sourceName": "Escaping Flatland",
+    "url": "https://www.henrikkarlsson.xyz/p/good-ideas",
+    "publishedAt": "2026-08-15T20:54:11Z",
+    "category": "Meaning & Living",
+    "readingMinutes": 4,
+    "likes": 516,
+    "comments": 112,
+    "engagementScore": 740,
+    "coverImage": "https://substackcdn.com/image/fetch/$s_!9VgW!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4697c31d-2502-48d2-b6c1-11e5ea97536f_2560x2174.jpeg",
+    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!9VgW!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4697c31d-2502-48d2-b6c1-11e5ea97536f_2560x2174.jpeg",
+    "platforms": {
+      "hn": {
+        "points": 516,
+        "comments": 112,
+        "itemUrl": "https://news.ycombinator.com/item?id=49314235"
       }
     }
   },
@@ -22390,6 +22390,30 @@
         "points": 23,
         "comments": 74,
         "itemUrl": "https://news.ycombinator.com/item?id=38567745"
+      }
+    }
+  },
+  {
+    "id": "themarginalian-org-2026-12-20-annabel-olson-usgs",
+    "title": "The Woman Who Mapped the Moon",
+    "excerpt": "“That best fact, the Moon,” Margaret Fuller called it, living through the golden age of astronomy. A town over, a young daguerreotypist had just sharpened its factuality by taking the f…",
+    "author": "unpredict",
+    "sourceSlug": "themarginalian-org",
+    "sourceName": "The Marginalian",
+    "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs",
+    "publishedAt": "2026-12-23T00:08:06Z",
+    "category": "Meaning & Living",
+    "readingMinutes": 5,
+    "likes": 151,
+    "comments": 10,
+    "engagementScore": 171,
+    "coverImage": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
+    "thumbnailUrl": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
+    "platforms": {
+      "hn": {
+        "points": 151,
+        "comments": 10,
+        "itemUrl": "https://news.ycombinator.com/item?id=51016173"
       }
     }
   },
