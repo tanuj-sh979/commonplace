@@ -20442,6 +20442,30 @@
     }
   },
   {
+    "id": "themarginalian-org-2026-12-20-annabel-olson-usgs",
+    "title": "The Woman Who Mapped the Moon",
+    "excerpt": "“That best fact, the Moon,” Margaret Fuller called it, living through the golden age of astronomy. A town over, a young daguerreotypist had just sharpened its factuality by taking the f…",
+    "author": "unpredict",
+    "sourceSlug": "themarginalian-org",
+    "sourceName": "The Marginalian",
+    "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs",
+    "publishedAt": "2026-12-23T00:08:06Z",
+    "category": "Meaning & Living",
+    "readingMinutes": 5,
+    "likes": 180,
+    "comments": 15,
+    "engagementScore": 210,
+    "coverImage": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
+    "thumbnailUrl": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
+    "platforms": {
+      "hn": {
+        "points": 180,
+        "comments": 15,
+        "itemUrl": "https://news.ycombinator.com/item?id=51016173"
+      }
+    }
+  },
+  {
     "id": "kk-org-thetechnium-the-shirky-prin",
     "title": "The Shirky Principle (2010)",
     "excerpt": "[Translations: Japanese] “Institutions will try to preserve the problem to which they are the solution.” — Clay Shirky I think this observation is brilliant. It reminds me of the clarity of the Peter Principle, which says that a person in … Continue reading →",
@@ -22390,30 +22414,6 @@
         "points": 23,
         "comments": 74,
         "itemUrl": "https://news.ycombinator.com/item?id=38567745"
-      }
-    }
-  },
-  {
-    "id": "themarginalian-org-2026-12-20-annabel-olson-usgs",
-    "title": "The Woman Who Mapped the Moon",
-    "excerpt": "“That best fact, the Moon,” Margaret Fuller called it, living through the golden age of astronomy. A town over, a young daguerreotypist had just sharpened its factuality by taking the f…",
-    "author": "unpredict",
-    "sourceSlug": "themarginalian-org",
-    "sourceName": "The Marginalian",
-    "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs",
-    "publishedAt": "2026-12-23T00:08:06Z",
-    "category": "Meaning & Living",
-    "readingMinutes": 5,
-    "likes": 151,
-    "comments": 10,
-    "engagementScore": 171,
-    "coverImage": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
-    "thumbnailUrl": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
-    "platforms": {
-      "hn": {
-        "points": 151,
-        "comments": 10,
-        "itemUrl": "https://news.ycombinator.com/item?id=51016173"
       }
     }
   },
