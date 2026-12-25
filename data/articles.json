@@ -2992,6 +2992,30 @@
     }
   },
   {
+    "id": "astralcodexten-com-p-the-hard-problem-of-consciousness",
+    "title": "The hard problem of consciousness doesn't correlate with anything",
+    "excerpt": "...",
+    "author": "paulpauper",
+    "sourceSlug": "astralcodexten-com",
+    "sourceName": "Astral Codex Ten",
+    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+    "publishedAt": "2026-12-23T23:50:16Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 294,
+    "comments": 501,
+    "engagementScore": 1296,
+    "coverImage": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
+    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
+    "platforms": {
+      "hn": {
+        "points": 294,
+        "comments": 501,
+        "itemUrl": "https://news.ycombinator.com/item?id=51030842"
+      }
+    }
+  },
+  {
     "id": "quantamagazine-org-mathematicians-discover-prime-conspiracy-20160313",
     "title": "Mathematicians Discover Prime Conspiracy | Quanta Magazine",
     "excerpt": "A previously unnoticed property of prime numbers seems to violate a long-standing assumption about how they behave.",
@@ -20258,6 +20282,30 @@
     }
   },
   {
+    "id": "themarginalian-org-2026-12-20-annabel-olson-usgs",
+    "title": "The Woman Who Mapped the Moon",
+    "excerpt": "“That best fact, the Moon,” Margaret Fuller called it, living through the golden age of astronomy. A town over, a young daguerreotypist had just sharpened its factuality by taking the f…",
+    "author": "unpredict",
+    "sourceSlug": "themarginalian-org",
+    "sourceName": "The Marginalian",
+    "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs",
+    "publishedAt": "2026-12-23T00:08:06Z",
+    "category": "Meaning & Living",
+    "readingMinutes": 5,
+    "likes": 185,
+    "comments": 15,
+    "engagementScore": 215,
+    "coverImage": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
+    "thumbnailUrl": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
+    "platforms": {
+      "hn": {
+        "points": 185,
+        "comments": 15,
+        "itemUrl": "https://news.ycombinator.com/item?id=51016173"
+      }
+    }
+  },
+  {
     "id": "cdixon-org-2012-11-19-a16z",
     "title": "Chris Dixon Joins Andreessen Horowitz",
     "excerpt": "programming, philosophy, history, internet, startups",
@@ -20438,30 +20486,6 @@
         "points": 102,
         "comments": 55,
         "itemUrl": "https://news.ycombinator.com/item?id=14949950"
-      }
-    }
-  },
-  {
-    "id": "themarginalian-org-2026-12-20-annabel-olson-usgs",
-    "title": "The Woman Who Mapped the Moon",
-    "excerpt": "“That best fact, the Moon,” Margaret Fuller called it, living through the golden age of astronomy. A town over, a young daguerreotypist had just sharpened its factuality by taking the f…",
-    "author": "unpredict",
-    "sourceSlug": "themarginalian-org",
-    "sourceName": "The Marginalian",
-    "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs",
-    "publishedAt": "2026-12-23T00:08:06Z",
-    "category": "Meaning & Living",
-    "readingMinutes": 5,
-    "likes": 180,
-    "comments": 15,
-    "engagementScore": 210,
-    "coverImage": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
-    "thumbnailUrl": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
-    "platforms": {
-      "hn": {
-        "points": 180,
-        "comments": 15,
-        "itemUrl": "https://news.ycombinator.com/item?id=51016173"
       }
     }
   },
@@ -22392,28 +22416,6 @@
         "points": 88,
         "comments": 42,
         "itemUrl": "https://news.ycombinator.com/item?id=8089803"
-      }
-    }
-  },
-  {
-    "id": "astralcodexten-com-p-beyond-abolish-the-fda",
-    "title": "Beyond \"Abolish the FDA\"",
-    "excerpt": "",
-    "author": "gHeadphone",
-    "sourceSlug": "astralcodexten-com",
-    "sourceName": "Astral Codex Ten",
-    "url": "https://www.astralcodexten.com/p/beyond-abolish-the-fda",
-    "publishedAt": "2023-12-08T11:28:43Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 23,
-    "comments": 74,
-    "engagementScore": 171,
-    "platforms": {
-      "hn": {
-        "points": 23,
-        "comments": 74,
-        "itemUrl": "https://news.ycombinator.com/item?id=38567745"
       }
     }
   },
