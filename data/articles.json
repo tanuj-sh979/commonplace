@@ -2316,6 +2316,30 @@
     }
   },
   {
+    "id": "astralcodexten-com-p-the-hard-problem-of-consciousness",
+    "title": "The hard problem of consciousness doesn't correlate with anything",
+    "excerpt": "...",
+    "author": "paulpauper",
+    "sourceSlug": "astralcodexten-com",
+    "sourceName": "Astral Codex Ten",
+    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+    "publishedAt": "2026-12-23T23:50:16Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 336,
+    "comments": 593,
+    "engagementScore": 1522,
+    "coverImage": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
+    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
+    "platforms": {
+      "hn": {
+        "points": 336,
+        "comments": 593,
+        "itemUrl": "https://news.ycombinator.com/item?id=51030842"
+      }
+    }
+  },
+  {
     "id": "theatlantic-com-technology-2026-01-america-polymarket-disaster-685662",
     "title": "Prediction markets are ushering in a world in which news becomes about gambling",
     "excerpt": "Why are the media obsessed with prediction markets?",
@@ -2988,30 +3012,6 @@
         "points": 1119,
         "comments": 89,
         "itemUrl": "https://news.ycombinator.com/item?id=3099595"
-      }
-    }
-  },
-  {
-    "id": "astralcodexten-com-p-the-hard-problem-of-consciousness",
-    "title": "The hard problem of consciousness doesn't correlate with anything",
-    "excerpt": "...",
-    "author": "paulpauper",
-    "sourceSlug": "astralcodexten-com",
-    "sourceName": "Astral Codex Ten",
-    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-    "publishedAt": "2026-12-23T23:50:16Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 294,
-    "comments": 501,
-    "engagementScore": 1296,
-    "coverImage": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
-    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
-    "platforms": {
-      "hn": {
-        "points": 294,
-        "comments": 501,
-        "itemUrl": "https://news.ycombinator.com/item?id=51030842"
       }
     }
   },
@@ -11784,6 +11784,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-ya4d5kysj4epxo4w9-evil-attractor-states-in-llms",
+    "title": "Evil Attractor States in LLMs — LessWrong",
+    "excerpt": "TL;DR • Headline: When left to talk to another copy of themselves about whatever they wanted to, a number of the models I tested from Mistral, xAI (…",
+    "author": "crab2",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "publishedAt": "2026-12-25T23:17:07Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 226,
+    "comments": 147,
+    "engagementScore": 520,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
+    "platforms": {
+      "hn": {
+        "points": 226,
+        "comments": 147,
+        "itemUrl": "https://news.ycombinator.com/item?id=51054983"
+      }
+    }
+  },
+  {
     "id": "gwern-net-inclusionism",
     "title": "In Defense of Inclusionism",
     "excerpt": "Iron Law of Bureaucracy: the downwards deletionism spiral discourages contribution and is how Wikipedia will die.",
@@ -17016,28 +17040,6 @@
     }
   },
   {
-    "id": "lesswrong-com-lw-7am-rational-home-buying",
-    "title": "Rational Home Buying",
-    "excerpt": "",
-    "author": "alexandros",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://lesswrong.com/lw/7am/rational_home_buying",
-    "publishedAt": "2011-08-27T12:04:12Z",
-    "category": "Learning",
-    "readingMinutes": 4,
-    "likes": 164,
-    "comments": 72,
-    "engagementScore": 308,
-    "platforms": {
-      "hn": {
-        "points": 164,
-        "comments": 72,
-        "itemUrl": "https://news.ycombinator.com/item?id=2931317"
-      }
-    }
-  },
-  {
     "id": "experimental-history-com-p-i-swear-the-ufo-is-coming-any-minute",
     "title": "I swear the UFO is coming any minute",
     "excerpt": "Links 'n' updates",
@@ -20238,6 +20240,30 @@
     }
   },
   {
+    "id": "themarginalian-org-2026-12-20-annabel-olson-usgs",
+    "title": "The Woman Who Mapped the Moon",
+    "excerpt": "“That best fact, the Moon,” Margaret Fuller called it, living through the golden age of astronomy. A town over, a young daguerreotypist had just sharpened its factuality by taking the f…",
+    "author": "unpredict",
+    "sourceSlug": "themarginalian-org",
+    "sourceName": "The Marginalian",
+    "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs",
+    "publishedAt": "2026-12-23T00:08:06Z",
+    "category": "Meaning & Living",
+    "readingMinutes": 5,
+    "likes": 186,
+    "comments": 15,
+    "engagementScore": 216,
+    "coverImage": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
+    "thumbnailUrl": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
+    "platforms": {
+      "hn": {
+        "points": 186,
+        "comments": 15,
+        "itemUrl": "https://news.ycombinator.com/item?id=51016173"
+      }
+    }
+  },
+  {
     "id": "cdixon-org-2011-08-28-do-you-want-to-sell-sugar-water-or-do-you-want-to-change-the-world",
     "title": "Do you want to sell sugar water or do you want to change the world?",
     "excerpt": "programming, philosophy, history, internet, startups",
@@ -20278,30 +20304,6 @@
         "points": 112,
         "comments": 52,
         "itemUrl": "https://news.ycombinator.com/item?id=25120106"
-      }
-    }
-  },
-  {
-    "id": "themarginalian-org-2026-12-20-annabel-olson-usgs",
-    "title": "The Woman Who Mapped the Moon",
-    "excerpt": "“That best fact, the Moon,” Margaret Fuller called it, living through the golden age of astronomy. A town over, a young daguerreotypist had just sharpened its factuality by taking the f…",
-    "author": "unpredict",
-    "sourceSlug": "themarginalian-org",
-    "sourceName": "The Marginalian",
-    "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs",
-    "publishedAt": "2026-12-23T00:08:06Z",
-    "category": "Meaning & Living",
-    "readingMinutes": 5,
-    "likes": 185,
-    "comments": 15,
-    "engagementScore": 215,
-    "coverImage": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
-    "thumbnailUrl": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
-    "platforms": {
-      "hn": {
-        "points": 185,
-        "comments": 15,
-        "itemUrl": "https://news.ycombinator.com/item?id=51016173"
       }
     }
   },
