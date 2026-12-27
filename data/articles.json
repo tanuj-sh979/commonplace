@@ -2222,6 +2222,30 @@
     }
   },
   {
+    "id": "astralcodexten-com-p-the-hard-problem-of-consciousness",
+    "title": "The hard problem of consciousness doesn't correlate with anything",
+    "excerpt": "...",
+    "author": "paulpauper",
+    "sourceSlug": "astralcodexten-com",
+    "sourceName": "Astral Codex Ten",
+    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+    "publishedAt": "2026-12-23T23:50:16Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 341,
+    "comments": 607,
+    "engagementScore": 1555,
+    "coverImage": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
+    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
+    "platforms": {
+      "hn": {
+        "points": 341,
+        "comments": 607,
+        "itemUrl": "https://news.ycombinator.com/item?id=51030842"
+      }
+    }
+  },
+  {
     "id": "experimental-history-com-p-i-like-em-thick",
     "title": "I like 'em thick: an apology to my English teachers",
     "excerpt": "OR: an apology to my English teachers",
@@ -2312,30 +2336,6 @@
         "points": 554,
         "comments": 488,
         "itemUrl": "https://news.ycombinator.com/item?id=36741910"
-      }
-    }
-  },
-  {
-    "id": "astralcodexten-com-p-the-hard-problem-of-consciousness",
-    "title": "The hard problem of consciousness doesn't correlate with anything",
-    "excerpt": "...",
-    "author": "paulpauper",
-    "sourceSlug": "astralcodexten-com",
-    "sourceName": "Astral Codex Ten",
-    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-    "publishedAt": "2026-12-23T23:50:16Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 336,
-    "comments": 593,
-    "engagementScore": 1522,
-    "coverImage": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
-    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
-    "platforms": {
-      "hn": {
-        "points": 336,
-        "comments": 593,
-        "itemUrl": "https://news.ycombinator.com/item?id=51030842"
       }
     }
   },
@@ -10512,6 +10512,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-ya4d5kysj4epxo4w9-evil-attractor-states-in-llms",
+    "title": "Evil Attractor States in LLMs — LessWrong",
+    "excerpt": "TL;DR • Headline: When left to talk to another copy of themselves about whatever they wanted to, a number of the models I tested from Mistral, xAI (…",
+    "author": "crab2",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "publishedAt": "2026-12-25T23:17:07Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 248,
+    "comments": 171,
+    "engagementScore": 590,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
+    "platforms": {
+      "hn": {
+        "points": 248,
+        "comments": 171,
+        "itemUrl": "https://news.ycombinator.com/item?id=51054983"
+      }
+    }
+  },
+  {
     "id": "slatestarcodex-com",
     "title": "SlateStarCodex Is Back Up",
     "excerpt": "",
@@ -11780,30 +11804,6 @@
         "points": 178,
         "comments": 173,
         "itemUrl": "https://news.ycombinator.com/item?id=19769199"
-      }
-    }
-  },
-  {
-    "id": "lesswrong-com-posts-ya4d5kysj4epxo4w9-evil-attractor-states-in-llms",
-    "title": "Evil Attractor States in LLMs — LessWrong",
-    "excerpt": "TL;DR • Headline: When left to talk to another copy of themselves about whatever they wanted to, a number of the models I tested from Mistral, xAI (…",
-    "author": "crab2",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-    "publishedAt": "2026-12-25T23:17:07Z",
-    "category": "Learning",
-    "readingMinutes": 5,
-    "likes": 226,
-    "comments": 147,
-    "engagementScore": 520,
-    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
-    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
-    "platforms": {
-      "hn": {
-        "points": 226,
-        "comments": 147,
-        "itemUrl": "https://news.ycombinator.com/item?id=51054983"
       }
     }
   },
@@ -16344,28 +16344,6 @@
     }
   },
   {
-    "id": "lesswrong-com-posts-dtmmp4ydjefk9y4rc-book-review-the-checklist-manifesto",
-    "title": "Book review: The Checklist Manifesto",
-    "excerpt": "",
-    "author": "lobbly",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/dtmmP4YdJEfK9y4Rc/book-review-the-checklist-manifesto",
-    "publishedAt": "2021-09-22T22:32:14Z",
-    "category": "Learning",
-    "readingMinutes": 4,
-    "likes": 164,
-    "comments": 86,
-    "engagementScore": 336,
-    "platforms": {
-      "hn": {
-        "points": 164,
-        "comments": 86,
-        "itemUrl": "https://news.ycombinator.com/item?id=28622867"
-      }
-    }
-  },
-  {
     "id": "fs-blog-steve-jobs-saying-no",
     "title": "The Focus to Say No (2011)",
     "excerpt": "To realize your potential you have to focus on the things that matter. You have to say no to good opportunities so you can pursue great ones.",
@@ -18486,6 +18464,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-iq55dawx7m2eyp6sz-is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "title": "Is buffer overflow detection already clean in Qwen3-32B? — LessWrong",
+    "excerpt": "Following the \"already clean\" debate, I wanted to check how code security concepts are represented in models. Is there a neuron for each vulnerabilit…",
+    "author": "dguard",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "publishedAt": "2026-12-26T21:18:28Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 181,
+    "comments": 42,
+    "engagementScore": 265,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/iq55dAWX7m2EYP6SZ/wbgpq2uwlov5ucorgozw",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/iq55dAWX7m2EYP6SZ/wbgpq2uwlov5ucorgozw",
+    "platforms": {
+      "hn": {
+        "points": 181,
+        "comments": 42,
+        "itemUrl": "https://news.ycombinator.com/item?id=51066798"
+      }
+    }
+  },
+  {
     "id": "slatestarcodex-com-2017-08-07-contra-grant-on-exaggerated-differences",
     "title": "Contra Grant On Exaggerated Differences",
     "excerpt": "",
@@ -20148,6 +20150,30 @@
     }
   },
   {
+    "id": "themarginalian-org-2026-12-20-annabel-olson-usgs",
+    "title": "The Woman Who Mapped the Moon",
+    "excerpt": "“That best fact, the Moon,” Margaret Fuller called it, living through the golden age of astronomy. A town over, a young daguerreotypist had just sharpened its factuality by taking the f…",
+    "author": "unpredict",
+    "sourceSlug": "themarginalian-org",
+    "sourceName": "The Marginalian",
+    "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs",
+    "publishedAt": "2026-12-23T00:08:06Z",
+    "category": "Meaning & Living",
+    "readingMinutes": 5,
+    "likes": 188,
+    "comments": 15,
+    "engagementScore": 218,
+    "coverImage": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
+    "thumbnailUrl": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
+    "platforms": {
+      "hn": {
+        "points": 188,
+        "comments": 15,
+        "itemUrl": "https://news.ycombinator.com/item?id=51016173"
+      }
+    }
+  },
+  {
     "id": "themarginalian-org-2012-12-13-bruno-munari-speak-italian-gestures",
     "title": "The Fine Art of Italian Hand Gestures: A Vintage Visual Dictionary by Bruno Munari",
     "excerpt": "A pocket guide to Neapolitan nonverbal communication.",
@@ -20236,30 +20262,6 @@
         "points": 95,
         "comments": 61,
         "itemUrl": "https://news.ycombinator.com/item?id=36310967"
-      }
-    }
-  },
-  {
-    "id": "themarginalian-org-2026-12-20-annabel-olson-usgs",
-    "title": "The Woman Who Mapped the Moon",
-    "excerpt": "“That best fact, the Moon,” Margaret Fuller called it, living through the golden age of astronomy. A town over, a young daguerreotypist had just sharpened its factuality by taking the f…",
-    "author": "unpredict",
-    "sourceSlug": "themarginalian-org",
-    "sourceName": "The Marginalian",
-    "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs",
-    "publishedAt": "2026-12-23T00:08:06Z",
-    "category": "Meaning & Living",
-    "readingMinutes": 5,
-    "likes": 186,
-    "comments": 15,
-    "engagementScore": 216,
-    "coverImage": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
-    "thumbnailUrl": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
-    "platforms": {
-      "hn": {
-        "points": 186,
-        "comments": 15,
-        "itemUrl": "https://news.ycombinator.com/item?id=51016173"
       }
     }
   },
