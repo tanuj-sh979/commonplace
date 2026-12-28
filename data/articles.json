@@ -2200,6 +2200,30 @@
     }
   },
   {
+    "id": "astralcodexten-com-p-the-hard-problem-of-consciousness",
+    "title": "The hard problem of consciousness doesn't correlate with anything",
+    "excerpt": "...",
+    "author": "paulpauper",
+    "sourceSlug": "astralcodexten-com",
+    "sourceName": "Astral Codex Ten",
+    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+    "publishedAt": "2026-12-23T23:50:16Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 342,
+    "comments": 610,
+    "engagementScore": 1562,
+    "coverImage": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
+    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
+    "platforms": {
+      "hn": {
+        "points": 342,
+        "comments": 610,
+        "itemUrl": "https://news.ycombinator.com/item?id=51030842"
+      }
+    }
+  },
+  {
     "id": "paulgraham-com-smart-html",
     "title": "Beyond Smart",
     "excerpt": "",
@@ -2218,30 +2242,6 @@
         "points": 695,
         "comments": 432,
         "itemUrl": "https://news.ycombinator.com/item?id=28947558"
-      }
-    }
-  },
-  {
-    "id": "astralcodexten-com-p-the-hard-problem-of-consciousness",
-    "title": "The hard problem of consciousness doesn't correlate with anything",
-    "excerpt": "...",
-    "author": "paulpauper",
-    "sourceSlug": "astralcodexten-com",
-    "sourceName": "Astral Codex Ten",
-    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-    "publishedAt": "2026-12-23T23:50:16Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 341,
-    "comments": 607,
-    "engagementScore": 1555,
-    "coverImage": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
-    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
-    "platforms": {
-      "hn": {
-        "points": 341,
-        "comments": 607,
-        "itemUrl": "https://news.ycombinator.com/item?id=51030842"
       }
     }
   },
@@ -10356,6 +10356,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-ya4d5kysj4epxo4w9-evil-attractor-states-in-llms",
+    "title": "Evil Attractor States in LLMs — LessWrong",
+    "excerpt": "TL;DR • Headline: When left to talk to another copy of themselves about whatever they wanted to, a number of the models I tested from Mistral, xAI (…",
+    "author": "crab2",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "publishedAt": "2026-12-25T23:17:07Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 254,
+    "comments": 172,
+    "engagementScore": 598,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
+    "platforms": {
+      "hn": {
+        "points": 254,
+        "comments": 172,
+        "itemUrl": "https://news.ycombinator.com/item?id=51054983"
+      }
+    }
+  },
+  {
     "id": "astralcodexten-com-p-in-the-long-run-were-all-dad",
     "title": "In the long run, we're all Dad",
     "excerpt": "",
@@ -10508,30 +10532,6 @@
         "points": 231,
         "comments": 180,
         "itemUrl": "https://news.ycombinator.com/item?id=21340030"
-      }
-    }
-  },
-  {
-    "id": "lesswrong-com-posts-ya4d5kysj4epxo4w9-evil-attractor-states-in-llms",
-    "title": "Evil Attractor States in LLMs — LessWrong",
-    "excerpt": "TL;DR • Headline: When left to talk to another copy of themselves about whatever they wanted to, a number of the models I tested from Mistral, xAI (…",
-    "author": "crab2",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-    "publishedAt": "2026-12-25T23:17:07Z",
-    "category": "Learning",
-    "readingMinutes": 5,
-    "likes": 248,
-    "comments": 171,
-    "engagementScore": 590,
-    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
-    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
-    "platforms": {
-      "hn": {
-        "points": 248,
-        "comments": 171,
-        "itemUrl": "https://news.ycombinator.com/item?id=51054983"
       }
     }
   },
@@ -17620,6 +17620,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-iq55dawx7m2eyp6sz-is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "title": "Is buffer overflow detection already clean in Qwen3-32B? — LessWrong",
+    "excerpt": "Following the \"already clean\" debate, I wanted to check how code security concepts are represented in models. Is there a neuron for each vulnerabilit…",
+    "author": "dguard",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "publishedAt": "2026-12-26T21:18:28Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 198,
+    "comments": 45,
+    "engagementScore": 288,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/iq55dAWX7m2EYP6SZ/wbgpq2uwlov5ucorgozw",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/iq55dAWX7m2EYP6SZ/wbgpq2uwlov5ucorgozw",
+    "platforms": {
+      "hn": {
+        "points": 198,
+        "comments": 45,
+        "itemUrl": "https://news.ycombinator.com/item?id=51066798"
+      }
+    }
+  },
+  {
     "id": "kk-org-ct2-heinleins-fan-mail-solution",
     "title": "Heinlein's Fan Mail Solution",
     "excerpt": "I found this letter in a folder of old correspondence from my days when I was editing at the Whole Earth Catalog. It is from the science fiction master Robert Heinlein. Heinlein engineered his own nerdy solution to a problem … Continue reading →",
@@ -18460,30 +18484,6 @@
         "points": 138,
         "comments": 64,
         "itemUrl": "https://news.ycombinator.com/item?id=15944198"
-      }
-    }
-  },
-  {
-    "id": "lesswrong-com-posts-iq55dawx7m2eyp6sz-is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-    "title": "Is buffer overflow detection already clean in Qwen3-32B? — LessWrong",
-    "excerpt": "Following the \"already clean\" debate, I wanted to check how code security concepts are represented in models. Is there a neuron for each vulnerabilit…",
-    "author": "dguard",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-    "publishedAt": "2026-12-26T21:18:28Z",
-    "category": "Learning",
-    "readingMinutes": 5,
-    "likes": 181,
-    "comments": 42,
-    "engagementScore": 265,
-    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/iq55dAWX7m2EYP6SZ/wbgpq2uwlov5ucorgozw",
-    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/iq55dAWX7m2EYP6SZ/wbgpq2uwlov5ucorgozw",
-    "platforms": {
-      "hn": {
-        "points": 181,
-        "comments": 42,
-        "itemUrl": "https://news.ycombinator.com/item?id=51066798"
       }
     }
   },

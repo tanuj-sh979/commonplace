@@ -2200,6 +2200,30 @@
     }
   },
   {
+    "id": "astralcodexten-com-p-the-hard-problem-of-consciousness",
+    "title": "The hard problem of consciousness doesn't correlate with anything",
+    "excerpt": "...",
+    "author": "paulpauper",
+    "sourceSlug": "astralcodexten-com",
+    "sourceName": "Astral Codex Ten",
+    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+    "publishedAt": "2026-12-23T23:50:16Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 342,
+    "comments": 610,
+    "engagementScore": 1562,
+    "coverImage": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
+    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
+    "platforms": {
+      "hn": {
+        "points": 342,
+        "comments": 610,
+        "itemUrl": "https://news.ycombinator.com/item?id=51030842"
+      }
+    }
+  },
+  {
     "id": "paulgraham-com-smart-html",
     "title": "Beyond Smart",
     "excerpt": "",
@@ -2218,30 +2242,6 @@
         "points": 695,
         "comments": 432,
         "itemUrl": "https://news.ycombinator.com/item?id=28947558"
-      }
-    }
-  },
-  {
-    "id": "astralcodexten-com-p-the-hard-problem-of-consciousness",
-    "title": "The hard problem of consciousness doesn't correlate with anything",
-    "excerpt": "...",
-    "author": "paulpauper",
-    "sourceSlug": "astralcodexten-com",
-    "sourceName": "Astral Codex Ten",
-    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-    "publishedAt": "2026-12-23T23:50:16Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 341,
-    "comments": 607,
-    "engagementScore": 1555,
-    "coverImage": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
-    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
-    "platforms": {
-      "hn": {
-        "points": 341,
-        "comments": 607,
-        "itemUrl": "https://news.ycombinator.com/item?id=51030842"
       }
     }
   },
