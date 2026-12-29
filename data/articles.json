@@ -2128,6 +2128,30 @@
     }
   },
   {
+    "id": "astralcodexten-com-p-the-hard-problem-of-consciousness",
+    "title": "The hard problem of consciousness doesn't correlate with anything",
+    "excerpt": "...",
+    "author": "paulpauper",
+    "sourceSlug": "astralcodexten-com",
+    "sourceName": "Astral Codex Ten",
+    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+    "publishedAt": "2026-12-23T23:50:16Z",
+    "category": "Original Thinking",
+    "readingMinutes": 4,
+    "likes": 343,
+    "comments": 613,
+    "engagementScore": 1569,
+    "coverImage": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
+    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
+    "platforms": {
+      "hn": {
+        "points": 343,
+        "comments": 613,
+        "itemUrl": "https://news.ycombinator.com/item?id=51030842"
+      }
+    }
+  },
+  {
     "id": "quantamagazine-org-computer-scientists-invent-an-efficient-new-way-to-count-20240516",
     "title": "Computer Scientists Invent an Efficient New Way to Count | Quanta Magazine",
     "excerpt": "By making use of randomness, a team has created a simple algorithm for estimating large numbers of distinct objects in a stream of data.",
@@ -2196,30 +2220,6 @@
         "points": 957,
         "comments": 303,
         "itemUrl": "https://news.ycombinator.com/item?id=48747304"
-      }
-    }
-  },
-  {
-    "id": "astralcodexten-com-p-the-hard-problem-of-consciousness",
-    "title": "The hard problem of consciousness doesn't correlate with anything",
-    "excerpt": "...",
-    "author": "paulpauper",
-    "sourceSlug": "astralcodexten-com",
-    "sourceName": "Astral Codex Ten",
-    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-    "publishedAt": "2026-12-23T23:50:16Z",
-    "category": "Original Thinking",
-    "readingMinutes": 4,
-    "likes": 342,
-    "comments": 610,
-    "engagementScore": 1562,
-    "coverImage": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
-    "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
-    "platforms": {
-      "hn": {
-        "points": 342,
-        "comments": 610,
-        "itemUrl": "https://news.ycombinator.com/item?id=51030842"
       }
     }
   },
@@ -17596,6 +17596,30 @@
     }
   },
   {
+    "id": "lesswrong-com-posts-iq55dawx7m2eyp6sz-is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "title": "Is buffer overflow detection already clean in Qwen3-32B? — LessWrong",
+    "excerpt": "Following the \"already clean\" debate, I wanted to check how code security concepts are represented in models. Is there a neuron for each vulnerabilit…",
+    "author": "dguard",
+    "sourceSlug": "lesswrong-com",
+    "sourceName": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "publishedAt": "2026-12-26T21:18:28Z",
+    "category": "Learning",
+    "readingMinutes": 5,
+    "likes": 199,
+    "comments": 45,
+    "engagementScore": 289,
+    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/iq55dAWX7m2EYP6SZ/wbgpq2uwlov5ucorgozw",
+    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/iq55dAWX7m2EYP6SZ/wbgpq2uwlov5ucorgozw",
+    "platforms": {
+      "hn": {
+        "points": 199,
+        "comments": 45,
+        "itemUrl": "https://news.ycombinator.com/item?id=51066798"
+      }
+    }
+  },
+  {
     "id": "kk-org-thetechnium-archives-2011-06-the-clock-in-th-php",
     "title": "The Clock in the Mountain",
     "excerpt": "A work crane at the Clock site in western Texas. There is a Clock ringing deep inside a mountain. It is a huge Clock, hundreds of feet tall, designed to tick for 10,000 years. Every once in a while the … Continue reading →",
@@ -17616,30 +17640,6 @@
         "points": 217,
         "comments": 36,
         "itemUrl": "https://news.ycombinator.com/item?id=2665380"
-      }
-    }
-  },
-  {
-    "id": "lesswrong-com-posts-iq55dawx7m2eyp6sz-is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-    "title": "Is buffer overflow detection already clean in Qwen3-32B? — LessWrong",
-    "excerpt": "Following the \"already clean\" debate, I wanted to check how code security concepts are represented in models. Is there a neuron for each vulnerabilit…",
-    "author": "dguard",
-    "sourceSlug": "lesswrong-com",
-    "sourceName": "LessWrong",
-    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-    "publishedAt": "2026-12-26T21:18:28Z",
-    "category": "Learning",
-    "readingMinutes": 5,
-    "likes": 198,
-    "comments": 45,
-    "engagementScore": 288,
-    "coverImage": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/iq55dAWX7m2EYP6SZ/wbgpq2uwlov5ucorgozw",
-    "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/iq55dAWX7m2EYP6SZ/wbgpq2uwlov5ucorgozw",
-    "platforms": {
-      "hn": {
-        "points": 198,
-        "comments": 45,
-        "itemUrl": "https://news.ycombinator.com/item?id=51066798"
       }
     }
   },
