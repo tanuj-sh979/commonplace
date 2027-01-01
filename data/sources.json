@@ -286,17 +286,6 @@
     "count": 25
   },
   {
-    "slug": "collabfund-com",
-    "name": "Collaborative Fund",
-    "author": "Collaborative Fund",
-    "platform": "rss",
-    "baseUrl": "https://collabfund.com",
-    "subscribeUrl": "https://collabfund.com",
-    "category": "Agency",
-    "host": "collabfund.com",
-    "count": 18
-  },
-  {
     "slug": "henrikkarlsson-xyz",
     "name": "Escaping Flatland",
     "author": "Henrik Karlsson",
@@ -305,6 +294,17 @@
     "subscribeUrl": "https://www.henrikkarlsson.xyz/subscribe",
     "category": "Meaning & Living",
     "host": "henrikkarlsson.xyz",
+    "count": 19
+  },
+  {
+    "slug": "collabfund-com",
+    "name": "Collaborative Fund",
+    "author": "Collaborative Fund",
+    "platform": "rss",
+    "baseUrl": "https://collabfund.com",
+    "subscribeUrl": "https://collabfund.com",
+    "category": "Agency",
+    "host": "collabfund.com",
     "count": 18
   },
   {
